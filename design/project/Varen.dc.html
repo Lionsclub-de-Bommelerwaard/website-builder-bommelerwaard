@@ -1,0 +1,938 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>Varen met ouderen pagina</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700;800&amp;display=swap">
+<style>
+@media (max-width:1100px){.lb-nav-desktop{display:none !important}.lb-nav-toggle{display:flex}}
+@media (min-width:1101px){.lb-mobile-panel{display:none !important}}
+header.lb-sticky{position:sticky;top:0;z-index:60}
+section[id],nav[id]{scroll-margin-top:120px}
+.lb-btn,.lb-nav-link,.lb-tab,.lb-mtile,.lb-chip,.lb-icon-btn,.lb-filter{transition:background-color .18s ease,color .18s ease,border-color .18s ease,box-shadow .18s ease,transform .18s ease}
+.lb-btn:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(0,51,141,.22)}
+.lb-btn--blue:hover{background:#1A4AA3 !important}
+.lb-btn--yellow:hover{background:#F7CF45 !important;color:#002266 !important}
+.lb-btn--ghost:hover{background:#00338D !important;color:#FFFFFF !important}
+.lb-btn--ghost-light:hover{background:#FFFFFF !important;color:#00338D !important}
+.lb-nav-link{border-radius:10px}
+.lb-nav-link:hover{background:#E8EDF5 !important;color:#00338D !important}
+.lb-tab:hover{background:#EEF2F9 !important;color:#00338D !important}
+.lb-mtile:hover{background:#2B5FB8 !important;border-color:#EBB700 !important;transform:translateX(4px)}
+.lb-mtile[aria-current]:hover{background:#FFF6D6 !important}
+.lb-chip:hover{background:#FFFFFF !important}
+.lb-icon-btn:hover{background:#EBB700 !important}
+.lb-filter[aria-pressed="false"]:hover{background:#E8EDF5 !important;border-color:#00338D !important;color:#00338D !important}
+.lb-btn:focus-visible,.lb-nav-link:focus-visible,.lb-tab:focus-visible,.lb-mtile:focus-visible,.lb-chip:focus-visible,.lb-icon-btn:focus-visible,.lb-filter:focus-visible,.lb-nav-toggle:focus-visible{outline:3px solid #EBB700;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.lb-btn:hover,.lb-mtile:hover{transform:none}}
+.lb-nav-toggle{display:none;align-items:center;gap:10px;min-height:48px;padding:0 18px 0 14px;border-radius:999px;border:2px solid #00338D;background:#FFFFFF;color:#00338D;font:inherit;font-size:17px;font-weight:700;cursor:pointer}
+.lb-nav-toggle:hover{background:#F0F4FB}
+.lb-nav-toggle[aria-expanded="true"]{background:#00338D;color:#FFFFFF}
+@media (max-width:1040px){.lb-nav-desktop{display:none !important}.lb-nav-toggle{display:flex}}
+@media (min-width:1041px){.lb-mobile-panel{display:none !important}}
+@media (max-width:480px){.lb-logo{height:56px !important}}
+@media (max-width:600px){h1{font-size:clamp(32px,9vw,44px) !important;line-height:1.08 !important;overflow-wrap:break-word}}
+footer a{text-decoration:none;transition:color .18s ease}footer a:hover{color:#EBB700 !important}footer a[href^="mailto"]:hover{text-decoration:underline}footer a:focus-visible{outline:3px solid #EBB700;outline-offset:2px;border-radius:4px}
+.lb-foto{transition:transform .2s ease,box-shadow .2s ease}.lb-foto img{transition:transform .4s ease}.lb-foto:hover{box-shadow:0 12px 28px rgba(0,51,141,.22)}.lb-foto:hover img{transform:scale(1.05)}.lb-foto:focus-visible{outline:3px solid #EBB700;outline-offset:3px}.lb-foto-zoom{opacity:.85;transition:opacity .2s ease}.lb-foto:hover .lb-foto-zoom{opacity:1}
+.lb-foto-track::-webkit-scrollbar{height:8px}.lb-foto-track::-webkit-scrollbar-thumb{background:#C3D0E8;border-radius:4px}
+.lb-lb-nav:hover{background:#F7CF45 !important}
+@media (max-width:900px){.lb-foto{flex-basis:calc((100% - 14px) / 2) !important}}
+@media (max-width:560px){.lb-foto{flex-basis:85% !important;height:220px !important}.lb-lb-nav{width:44px !important;height:44px !important}}
+@media (prefers-reduced-motion:reduce){.lb-foto:hover img{transform:none}.lb-foto-track{scroll-behavior:auto !important}}
+body{margin:0;background:#E8EDF5}
+a{color:#00338D}a:hover{color:#002266}
+h1,h2,h3{font-family:'Helvetica Neue Condensed','Roboto Condensed','Arial Narrow',sans-serif;font-weight:700}
+</style>
+</helmet>
+<div style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #13203F; background: #E8EDF5; font-size: 18px; line-height: 1.55">
+
+<!-- HEADER -->
+<header class="lb-sticky" onMouseLeave="{{ closeMenu }}" style="background: #FFFFFF; border-bottom: 1px solid #D6DDEA">
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="Main.dc.html" style="display: flex; align-items: center; text-decoration: none">
+<img src="/_blob/63e7d255989add22a7805f5afb50724b" class="lb-logo" alt="Lions helpen! De Bommelerwaard – naar de homepage" style="height: 72px; width: auto; display: block; padding: 8px 12px">
+</a>
+<nav class="lb-nav-desktop" aria-label="Hoofdmenu" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px">
+<a href="Main.dc.html#wat-we-doen" class="lb-nav-link" style="padding: 12px 14px; text-decoration: none; color: #00338D; font-weight: 700; border-bottom: 3px solid #EBB700">Wat we doen</a>
+<a href="Agenda.dc.html" class="lb-nav-link" style="padding: 12px 14px; text-decoration: none; color: #13203F; font-weight: 600">Agenda</a>
+<a href="Nieuws.dc.html" class="lb-nav-link" style="padding: 12px 14px; text-decoration: none; color: #13203F; font-weight: 600">Nieuws</a>
+<a href="OverOns.dc.html" class="lb-nav-link" style="padding: 12px 14px; text-decoration: none; color: #13203F; font-weight: 600">Over ons</a>
+<a href="Contact.dc.html" class="lb-nav-link" style="padding: 12px 14px; text-decoration: none; color: #13203F; font-weight: 600">Contact</a>
+<a href="Main.dc.html#steun" class="lb-btn lb-btn--blue" style="margin-left: 8px; padding: 12px 20px; border-radius: 999px; background: #00338D; color: #FFFFFF; text-decoration: none; font-weight: 700">Doe mee</a>
+</nav>
+<button type="button" class="lb-nav-toggle" aria-controls="lb-mobile-menu" aria-expanded="{{ menuExpanded }}" aria-label="{{ menuLabel }}" onClick="{{ toggleMenu }}">
+<sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></sc-if>
+<sc-if value="{{ menuClosed }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"></path></svg></sc-if>
+<span>Menu</span>
+</button>
+</div>
+<sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+<div id="lb-mobile-menu" class="lb-mobile-panel" style="background: #00338D; box-shadow: 0 18px 32px rgba(0, 31, 87, 0.28)">
+<nav aria-label="Hoofdmenu mobiel" style="max-width: 1200px; margin: 0 auto; padding: 20px 20px 28px; display: flex; flex-direction: column; gap: 10px">
+<a href="Main.dc.html#wat-we-doen" onClick="{{ closeMenu }}" aria-current="page" class="lb-mtile" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 18px; background: #FFFFFF; border: 2px solid #EBB700; border-radius: 16px; text-decoration: none; color: #00338D">
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 26px; line-height: 1.1">Wat we doen</span><span style="font-size: 15px; color: #55565A">Evenementen, acties en jongeren</span></span>
+<span aria-hidden="true" style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: #EBB700; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00338D" stroke-width="2.6"><path d="M9 6l6 6-6 6"></path></svg></span>
+</a>
+<a href="Agenda.dc.html" onClick="{{ closeMenu }}" class="lb-mtile" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 18px; background: #1A4AA3; border: 2px solid #2F5DB5; border-radius: 16px; text-decoration: none; color: #FFFFFF">
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 26px; line-height: 1.1">Agenda</span><span style="font-size: 15px; color: #D6E0F5">Alle data op één plek</span></span>
+<span aria-hidden="true" style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: #EBB700; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00338D" stroke-width="2.6"><path d="M9 6l6 6-6 6"></path></svg></span>
+</a>
+<a href="Nieuws.dc.html" onClick="{{ closeMenu }}" class="lb-mtile" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 18px; background: #1A4AA3; border: 2px solid #2F5DB5; border-radius: 16px; text-decoration: none; color: #FFFFFF">
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 26px; line-height: 1.1">Nieuws</span><span style="font-size: 15px; color: #D6E0F5">Opbrengsten en terugblikken</span></span>
+<span aria-hidden="true" style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: #EBB700; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00338D" stroke-width="2.6"><path d="M9 6l6 6-6 6"></path></svg></span>
+</a>
+<a href="OverOns.dc.html" onClick="{{ closeMenu }}" class="lb-mtile" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 18px; background: #1A4AA3; border: 2px solid #2F5DB5; border-radius: 16px; text-decoration: none; color: #FFFFFF">
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 26px; line-height: 1.1">Over ons</span><span style="font-size: 15px; color: #D6E0F5">De club en het bestuur</span></span>
+<span aria-hidden="true" style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: #EBB700; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00338D" stroke-width="2.6"><path d="M9 6l6 6-6 6"></path></svg></span>
+</a>
+<a href="Contact.dc.html" onClick="{{ closeMenu }}" class="lb-mtile" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 18px; background: #1A4AA3; border: 2px solid #2F5DB5; border-radius: 16px; text-decoration: none; color: #FFFFFF">
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 26px; line-height: 1.1">Contact</span><span style="font-size: 15px; color: #D6E0F5">Stel je vraag of meld je aan</span></span>
+<span aria-hidden="true" style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: #EBB700; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00338D" stroke-width="2.6"><path d="M9 6l6 6-6 6"></path></svg></span>
+</a>
+<a href="Main.dc.html#steun" onClick="{{ closeMenu }}" class="lb-btn lb-btn--yellow" style="margin-top: 10px; display: flex; justify-content: center; align-items: center; min-height: 54px; border-radius: 999px; background: #EBB700; color: #00338D; text-decoration: none; font-weight: 700; font-size: 18px">Doe mee</a>
+<div style="margin-top: 14px; padding-top: 18px; border-top: 1px solid #2F5DB5; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; font-size: 15px">
+<a href="mailto:contact@lionsbommelerwaard.nl" style="font-weight: 700; color: #FFFFFF">contact@lionsbommelerwaard.nl</a>
+<span style="display: flex; gap: 8px"><a href="#" aria-label="Instagram" class="lb-icon-btn" style="width: 44px; height: 44px; border-radius: 50%; background: rgba(255, 255, 255, 0.14); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.8"></circle></svg></a><a href="#" aria-label="Facebook" class="lb-icon-btn" style="width: 44px; height: 44px; border-radius: 50%; background: rgba(255, 255, 255, 0.14); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8"><path d="M15 3h-2.5A3.5 3.5 0 009 6.5V9H6.5v3.5H9V21h3.5v-8.5H15l.5-3.5h-3V7a1 1 0 011-1H15z"></path></svg></a><a href="#" aria-label="YouTube" class="lb-icon-btn" style="width: 44px; height: 44px; border-radius: 50%; background: rgba(255, 255, 255, 0.14); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"></rect><path d="M10 9.5v5l4.5-2.5z"></path></svg></a></span>
+</div>
+</nav>
+</div>
+</sc-if>
+</header>
+
+<!-- HERO -->
+<section style="background: #00338D; color: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 28px 24px 64px">
+<nav aria-label="Kruimelpad" style="font-size: 15px; color: #D6E0F5; margin-bottom: 32px"><a href="Main.dc.html" style="color: #D6E0F5">Home</a> / <a href="Main.dc.html" style="color: #D6E0F5">Wat we doen</a> / <a href="Main.dc.html#wat-we-doen" style="color: #D6E0F5">Evenementen</a> / <span style="color: #FFFFFF">Varen met ouderen</span></nav>
+<div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<span style="align-self: flex-start; font-size: 13px; font-weight: 700; padding: 4px 12px; border-radius: 999px; background: #E5EDFF; color: #00338D">Evenement</span>
+<h1 style="margin: 0; font-size: 60px; line-height: 1.02">Varen met ouderen</h1>
+<p style="margin: 0; font-size: 21px; color: #D6E0F5; max-width: 580px">Na het succes van de afgelopen jaren organiseren we ook in 2027 weer een geheel verzorgde middag aan boord van partyschip de Columbus. Voor zo'n 150 ouderen die niet zomaar meer buiten komen, en hun begeleiders.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px">
+<a href="#aanmelden" class="lb-btn lb-btn--yellow" style="padding: 14px 24px; border-radius: 999px; background: #EBB700; color: #00338D; text-decoration: none; font-weight: 700">Iemand aanmelden</a>
+<a href="#fotos" class="lb-btn lb-btn--ghost-light" style="padding: 14px 24px; border-radius: 999px; border: 2px solid #FFFFFF; color: #FFFFFF; text-decoration: none; font-weight: 700">Bekijk de foto's</a>
+</div>
+</div>
+<img src="/_blob/0a0dba3a007afb7878f6b131588b7069" alt="Een Lion tilt een lachende deelneemster speels op zijn rug voor de boot Columbus" style="flex: 1 1 400px; min-width: 0; width: 100%; height: 460px; object-fit: cover; object-position: 50% 40%; border-radius: 20px; display: block">
+</div>
+</div>
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px 56px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1px; background: #1F4BA0; border-radius: 16px; overflow: hidden">
+<div style="background: #002A75; padding: 22px"><div style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 34px; color: #EBB700">150</div><div style="color: #D6E0F5; font-size: 16px">ouderen uit de Bommelerwaard jaarlijks aan boord van de Columbus</div></div>
+<div style="background: #002A75; padding: 22px"><div style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 34px; color: #EBB700">4e editie</div><div style="color: #D6E0F5; font-size: 16px">en elk jaar groeit het</div></div>
+<div style="background: #002A75; padding: 22px"><div style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 34px; color: #EBB700">Gratis</div><div style="color: #D6E0F5; font-size: 16px">voor de gasten: de kosten zijn voor rekening van de Lions</div></div>
+<div style="background: #002A75; padding: 22px"><div style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 34px; color: #EBB700">Zaterdag 19 juni 2027</div><div style="color: #D6E0F5; font-size: 16px">volgende vaartocht</div></div>
+</div>
+</div>
+</section>
+
+<!-- TABBLADEN -->
+<nav aria-label="Op deze pagina" style="background: #FFFFFF; border-bottom: 1px solid #D6DDEA">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; gap: 4px; overflow-x: auto">
+<a href="#middag" class="lb-tab" style="padding: 18px 16px; white-space: nowrap; text-decoration: none; color: #00338D; font-weight: 700; border-bottom: 3px solid #EBB700">De middag</a>
+<a href="#programma" class="lb-tab" style="padding: 18px 16px; white-space: nowrap; text-decoration: none; color: #13203F; font-weight: 600">Programma en locatie</a>
+<a href="#aanmelden" class="lb-tab" style="padding: 18px 16px; white-space: nowrap; text-decoration: none; color: #13203F; font-weight: 600">Aanmelden</a>
+<a href="#helpen" class="lb-tab" style="padding: 18px 16px; white-space: nowrap; text-decoration: none; color: #13203F; font-weight: 600">Helpen of sponsoren</a>
+<a href="#fotos" class="lb-tab" style="padding: 18px 16px; white-space: nowrap; text-decoration: none; color: #13203F; font-weight: 600">Foto's</a>
+</div>
+</nav>
+
+<!-- DE MIDDAG -->
+<section id="middag" style="max-width: 1200px; margin: 0 auto; padding: 64px 24px 32px">
+<h2 style="margin: 0 0 8px; font-size: 36px">Zo ziet de middag eruit</h2>
+<p style="margin: 0 0 28px; color: #55565A; max-width: 680px">Van de ontvangst aan de kade tot het afscheid op de loopplank: de Lions staan zelf in de bediening en de accordeonist vaart weer mee.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px">
+<div style="background: #FFFFFF; border: 1px solid #D6DDEA; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column">
+<img src="/_blob/126a4f2abd7268d92809bd8b52144ffc" alt="Een Lion helpt een lachende dame in een rolstoel over de loopplank" style="height: 200px; width: 100%; object-fit: cover; display: block">
+<div style="padding: 22px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 14px; font-weight: 700; color: #00338D">1 · Aan boord</span><h3 style="margin: 0; font-size: 21px">Iedereen kan mee</h3><p style="margin: 0; color: #55565A; font-size: 16px">Met rolstoel of rollator: Lions helpen iedereen veilig aan boord.</p></div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #D6DDEA; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column">
+<img src="/_blob/ef09947c55391910553de518ed0cb78f" alt="Een dienblad met kopjes soep wordt rondgebracht" style="height: 200px; width: 100%; object-fit: cover; display: block">
+<div style="padding: 22px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 14px; font-weight: 700; color: #00338D">2 · Lunch</span><h3 style="margin: 0; font-size: 21px">Soep, broodjes en een drankje</h3><p style="margin: 0; color: #55565A; font-size: 16px">De Lions bedienen zelf, van de bar tot aan tafel.</p></div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #D6DDEA; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column">
+<img src="/_blob/fe45a950a15fc9048b0ea07596418144" alt="De accordeonist speelt aan boord terwijl een gast enthousiast meedanst" style="height: 200px; width: 100%; object-fit: cover; object-position: 55% 30%; display: block">
+<div style="padding: 22px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 14px; font-weight: 700; color: #00338D">3 · Muziek</span><h3 style="margin: 0; font-size: 21px">Meezingen met liedjes van vroeger</h3><p style="margin: 0; color: #55565A; font-size: 16px">De accordeonist speelt bekende liedjes van vroeger. Meezingen mag natuurlijk!</p></div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #D6DDEA; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column">
+<img src="/_blob/17a37cea6cbcbab161560a122435684c" alt="Gasten zitten aan tafel in de salon met uitzicht op de Maas" style="height: 200px; width: 100%; object-fit: cover; display: block">
+<div style="padding: 22px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 14px; font-weight: 700; color: #00338D">4 · Varen</span><h3 style="margin: 0; font-size: 21px">Genieten op de Maas</h3><p style="margin: 0; color: #55565A; font-size: 16px">Een paar uur varen met uitzicht op de uiterwaarden.</p></div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #D6DDEA; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column">
+<img src="/_blob/3384993399ee9a626d7fd4965f104f51" alt="Een dame met rollator loopt over de versierde loopplank" style="height: 200px; width: 100%; object-fit: cover; object-position: 50% 30%; display: block">
+<div style="padding: 22px; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 14px; font-weight: 700; color: #00338D">5 · Afscheid</span><h3 style="margin: 0; font-size: 21px">Weer van boord en naar huis</h3><p style="margin: 0; color: #55565A; font-size: 16px">Rond 15.30 uur zijn we terug in de haven. We helpen iedereen veilig van boord en naar de auto.</p></div>
+</div>
+</div>
+</section>
+
+<!-- PROGRAMMA -->
+<section id="programma" style="max-width: 1200px; margin: 0 auto; padding: 32px 24px 32px">
+<h2 style="margin: 0 0 20px; font-size: 36px">Programma en locatie</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch">
+<div style="flex: 1 1 420px; min-width: 0; background: #FFFFFF; border-radius: 20px; padding: 28px 30px; box-shadow: 0 10px 28px rgba(0, 51, 141, 0.08)">
+<div style="font-size: 14px; font-weight: 700; color: #00338D; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 16px">Tijdschema · zaterdag 19 juni 2027</div>
+<ol style="margin: 0; padding: 0; list-style: none">
+<li style="display: flex; gap: 18px; position: relative; padding-bottom: 22px">
+<span aria-hidden="true" style="position: absolute; left: 11px; top: 26px; bottom: 0; width: 2px; background: #D6DDEA"></span>
+<span aria-hidden="true" style="flex: none; width: 24px; height: 24px; border-radius: 50%; background: #EBB700; border: 4px solid #FDF1C7; box-sizing: border-box; margin-top: 2px"></span>
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 20px; color: #00338D">11.30 – 12.00 uur</span><span style="font-weight: 700">Aan boord van de Columbus</span><span style="color: #55565A; font-size: 16px">De gasten worden ontvangen en gaan aan boord.</span></span>
+</li>
+<li style="display: flex; gap: 18px; position: relative; padding-bottom: 22px">
+<span aria-hidden="true" style="position: absolute; left: 11px; top: 26px; bottom: 0; width: 2px; background: #D6DDEA"></span>
+<span aria-hidden="true" style="flex: none; width: 24px; height: 24px; border-radius: 50%; background: #EBB700; border: 4px solid #FDF1C7; box-sizing: border-box; margin-top: 2px"></span>
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 20px; color: #00338D">12.15 uur</span><span style="font-weight: 700">Afvaart</span><span style="color: #55565A; font-size: 16px">Een stukje varen op de Maas. Onderweg is er een kopje soep, een broodje en wat te drinken.</span></span>
+</li>
+<li style="display: flex; gap: 18px; position: relative; padding-bottom: 22px">
+<span aria-hidden="true" style="position: absolute; left: 11px; top: 26px; bottom: 0; width: 2px; background: #D6DDEA"></span>
+<span aria-hidden="true" style="flex: none; width: 24px; height: 24px; border-radius: 50%; background: #EBB700; border: 4px solid #FDF1C7; box-sizing: border-box; margin-top: 2px"></span>
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 20px; color: #00338D">15.30 uur</span><span style="font-weight: 700">Terug in de haven</span><span style="color: #55565A; font-size: 16px">Aankomst in de haven van De Zandmeren in Kerkdriel.</span></span>
+</li>
+<li style="display: flex; gap: 18px; position: relative; padding-bottom: 0px">
+
+<span aria-hidden="true" style="flex: none; width: 24px; height: 24px; border-radius: 50%; background: #EBB700; border: 4px solid #FDF1C7; box-sizing: border-box; margin-top: 2px"></span>
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 20px; color: #00338D">15.45 – 16.15 uur</span><span style="font-weight: 700">Weer thuis</span><span style="color: #55565A; font-size: 16px">Afhankelijk van de reisafstand is iedereen weer thuis.</span></span>
+</li>
+</ol>
+</div>
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div style="background: #00338D; color: #FFFFFF; border-radius: 20px; padding: 28px 30px; display: flex; flex-direction: column; gap: 10px">
+<div style="font-size: 14px; font-weight: 700; color: #EBB700; text-transform: uppercase; letter-spacing: 0.06em">Locatie</div>
+<div style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 26px; line-height: 1.15">Haven De Zandmeren, Kerkdriel</div>
+<p style="margin: 0; color: #D6E0F5; font-size: 16px">De Columbus ligt aan de achterste steiger. Rijd helemaal door tot achterin de haven, door het hek van Waterfeesten.nl. De Columbus ligt dan aan de lange steiger links.</p>
+</div>
+<div style="background: #FFFFFF; border-radius: 20px; padding: 24px 28px; box-shadow: 0 10px 28px rgba(0, 51, 141, 0.08)">
+<div style="font-weight: 700; font-size: 18px; margin-bottom: 8px">Goed toegankelijk</div>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 16px; color: #3D3E42">
+<li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: #3F6E0F; font-weight: 800">✓</span>Boot en steiger zijn goed ingericht op rollators en rolstoelen</li>
+<li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: #3F6E0F; font-weight: 800">✓</span>Indien gewenst helpen we u met aan boord komen</li>
+<li style="display: flex; gap: 10px"><span aria-hidden="true" style="color: #3F6E0F; font-weight: 800">✓</span>Er is een invalidentoilet aan boord</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<!-- AANMELDEN -->
+<section id="aanmelden" style="max-width: 1200px; margin: 0 auto; padding: 32px 24px 64px">
+<div style="display: flex; flex-wrap: wrap; background: #FFFFFF; border: 1px solid #D6DDEA; border-radius: 20px; overflow: hidden">
+<img src="/_blob/c68cb9a76ca360810e46b427ae7993d9" alt="Een Lion, een jonge vrijwilliger en een lachende oudere dame voor de boot" style="flex: 1 1 380px; min-width: 0; width: 100%; min-height: 320px; object-fit: cover; display: block">
+<div style="flex: 1 1 420px; min-width: 0; padding: 36px; display: flex; flex-direction: column; gap: 14px">
+<span style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 700; padding: 5px 14px; border-radius: 999px; background: #E4F2D3; color: #3F6E0F"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #76BC21"></span>Aanmelden voor 2027 is mogelijk · er zijn nog plaatsen</span>
+<h2 style="margin: 0; font-size: 32px; line-height: 1.1">Kent u iemand die mee wil?</h2>
+<p style="margin: 0">De vaartocht is voor ouderen uit de Bommelerwaard die er niet vaak meer op uit kunnen. Aanmelden kan voor uzelf, maar ook voor een buurvrouw, opa of cliënt.</p>
+<ul style="margin: 0; padding-left: 20px; color: #55565A; font-size: 16px; display: flex; flex-direction: column; gap: 4px">
+<li>Deelname is gratis: de kosten zijn voor rekening van de Lions</li>
+<li>Rolstoel of rollator? Geen probleem, geef het even door</li>
+<li>Vervoer naar de boot regelt u zelf. Uiteraard helpen we u wel van de auto naar de boot.</li>
+</ul>
+<p style="margin: 0; font-size: 16px; color: #3D3E42">Vragen vooraf, of over een aanmelding die u al gedaan heeft? Mail naar <a href="mailto:contact@lionsbommelerwaard.nl" style="font-weight: 700; white-space: nowrap">contact@lionsbommelerwaard.nl</a>. We antwoorden vlot en nemen desgewenst even contact met u op.</p>
+<a href="#aanmeldformulier" class="lb-btn lb-btn--blue" style="align-self: flex-start; margin-top: 6px; padding: 14px 24px; border-radius: 999px; background: #00338D; color: #FFFFFF; text-decoration: none; font-weight: 700">Naar het aanmeldformulier ↓</a>
+</div>
+</div>
+<div id="aanmeldformulier" style="margin-top: 24px; background: #FDF1C7; border: 1px solid #F3D97A; border-radius: 22px; padding: 32px; box-shadow: 0 10px 28px rgba(0, 51, 141, 0.08)">
+<sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
+<form onSubmit="{{ submit }}" style="display: flex; flex-direction: column; gap: 22px; max-width: 820px">
+<div><h3 style="margin: 0 0 4px; font-size: 30px">Aanmelden Lions Vaartocht 2027</h3><p style="margin: 0; color: #55565A; font-size: 16px">Meld uzelf, een naaste of een groep cliënten aan. Deelname is gratis.</p></div>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 16px"><span>Instantie/zorginstelling <span style="font-weight: 400; color: #55565A">(indien van toepassing)</span></span><input type="text" autocomplete="organization" style="min-height: 48px; padding: 0 14px; border: 1px solid #C9D0DF; border-radius: 12px; font: inherit; font-weight: 400; background: #FFFFFF; color: #13203F"></label>
+<fieldset style="margin: 0; border: 0; padding: 0">
+<legend style="padding: 0; margin-bottom: 8px; font-weight: 600; font-size: 16px">Naam contactpersoon <span aria-hidden="true" style="color: #B00000">*</span></legend>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 16px"><span style="font-weight: 400; font-size: 14px; color: #55565A">Voornaam</span><input type="text" required autocomplete="given-name" style="min-height: 48px; padding: 0 14px; border: 1px solid #C9D0DF; border-radius: 12px; font: inherit; font-weight: 400; background: #FFFFFF; color: #13203F"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 16px"><span style="font-weight: 400; font-size: 14px; color: #55565A">Achternaam</span><input type="text" required autocomplete="family-name" style="min-height: 48px; padding: 0 14px; border: 1px solid #C9D0DF; border-radius: 12px; font: inherit; font-weight: 400; background: #FFFFFF; color: #13203F"></label>
+</div>
+</fieldset>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 16px"><span>E-mailadres <span aria-hidden="true" style="color: #B00000">*</span></span><input type="email" required autocomplete="email" style="min-height: 48px; padding: 0 14px; border: 1px solid #C9D0DF; border-radius: 12px; font: inherit; font-weight: 400; background: #FFFFFF; color: #13203F"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 16px"><span>Telefoon <span aria-hidden="true" style="color: #B00000">*</span></span><input type="tel" required autocomplete="tel" inputmode="tel" style="min-height: 48px; padding: 0 14px; border: 1px solid #C9D0DF; border-radius: 12px; font: inherit; font-weight: 400; background: #FFFFFF; color: #13203F"></label>
+</div>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 16px; max-width: 220px"><span>Aantal personen <span aria-hidden="true" style="color: #B00000">*</span></span><input type="number" required min="1" max="50" step="1" inputmode="numeric" style="min-height: 48px; padding: 0 14px; border: 1px solid #C9D0DF; border-radius: 12px; font: inherit; font-weight: 400; background: #FFFFFF; color: #13203F"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 16px"><span>Opmerkingen <span style="font-weight: 400; color: #55565A">(optioneel)</span></span><span style="font-weight: 400; font-size: 14px; color: #55565A">Laat ons weten als er iets bijzonders is waar we rekening mee kunnen houden, zoals een rolstoel, rollator of dieetwens.</span><textarea rows="5" style="padding: 12px 14px; border: 1px solid #C9D0DF; border-radius: 12px; font: inherit; font-weight: 400; background: #FFFFFF; resize: vertical"></textarea></label>
+<label style="display: flex; gap: 12px; align-items: flex-start; font-size: 15px; color: #3D3E42"><input type="checkbox" required style="width: 22px; height: 22px; margin: 1px 0 0; accent-color: #00338D; flex: none"><span>Ik ga akkoord dat Lionsclub De Bommelerwaard deze gegevens gebruikt voor de organisatie van de vaartocht, zoals beschreven in de <a href="Privacy.dc.html" style="font-weight: 700">privacyverklaring</a>.</span></label>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: center">
+<button type="submit" class="lb-btn lb-btn--blue" style="min-height: 52px; padding: 0 30px; border: 0; border-radius: 999px; background: #00338D; color: #FFFFFF; font: inherit; font-weight: 700; font-size: 17px; cursor: pointer">Aanmelding versturen</button>
+<span style="font-size: 15px; color: #55565A"><span aria-hidden="true" style="color: #B00000">*</span> verplicht veld</span>
+</div>
+</form>
+</sc-if>
+<sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
+<div role="status" style="display: flex; flex-direction: column; align-items: flex-start; gap: 14px; padding: 8px 0">
+<span aria-hidden="true" style="width: 64px; height: 64px; border-radius: 50%; background: #E4F2D3; display: flex; align-items: center; justify-content: center"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#3F6E0F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>
+<h3 style="margin: 0; font-size: 30px">Bedankt voor uw aanmelding!</h3>
+<p style="margin: 0; color: #3D3E42">We hebben de aanmelding voor de Lions Vaartocht ontvangen. U krijgt een bevestiging per mail, en dichter bij de vaartocht volgt de praktische informatie.</p>
+<button type="button" onClick="{{ reset }}" class="lb-btn lb-btn--ghost" style="min-height: 48px; padding: 0 22px; border-radius: 999px; border: 2px solid #00338D; background: #FFFFFF; color: #00338D; font: inherit; font-weight: 700; cursor: pointer">Nog iemand aanmelden</button>
+</div>
+</sc-if>
+</div>
+</section>
+
+<!-- HELPEN -->
+<section id="helpen" style="background: #FFFFFF; border-top: 1px solid #D6DDEA; border-bottom: 1px solid #D6DDEA">
+<div style="max-width: 1200px; margin: 0 auto; padding: 64px 24px; display: flex; flex-wrap: wrap; gap: 20px">
+<div style="flex: 1 1 360px; min-width: 0; display: flex; gap: 20px; align-items: center; background: #E8EDF5; border-radius: 18px; padding: 24px">
+<img src="/_blob/126631d1c2b98cca0a1fbd7fc47e311a" alt="Een Lion in Lions-schort met een dienblad koffie" style="width: 120px; height: 160px; object-fit: cover; border-radius: 12px; flex: none; display: block">
+<div><h3 style="margin: 0 0 6px; font-size: 22px">Help een middag mee</h3><p style="margin: 0 0 8px; color: #55565A; font-size: 16px">Begeleiders en chauffeurs zijn altijd welkom.</p><a href="Contact.dc.html#onderwerp-vrijwilliger" style="font-weight: 700">Meld je als vrijwilliger →</a></div>
+</div>
+<div style="flex: 1 1 360px; min-width: 0; display: flex; gap: 20px; align-items: center; background: #00338D; color: #FFFFFF; border-radius: 18px; padding: 24px">
+<img src="/_blob/d4323db632aca140b90d766290a27a6c" alt="Lions achter de bar aan boord schenken drankjes in" style="width: 120px; height: 160px; object-fit: cover; border-radius: 12px; flex: none; display: block">
+<div><h3 style="margin: 0 0 6px; font-size: 22px">Maak het mogelijk</h3><p style="margin: 0 0 8px; color: #D6E0F5; font-size: 16px">Sponsor de boot, de lunch of de muziek en zet 150 ouderen in het zonnetje.</p><a href="Contact.dc.html#onderwerp-sponsor" style="font-weight: 700; color: #EBB700">Word sponsor →</a></div>
+</div>
+</div>
+</section>
+
+<!-- FOTO'S -->
+<section id="fotos" style="max-width: 1200px; margin: 0 auto; padding: 64px 24px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 20px">
+<div><h2 style="margin: 0 0 4px; font-size: 36px">Foto's van de vaartocht</h2><p style="margin: 0; color: #55565A; font-size: 16px; max-width: 680px">Een greep uit de mooiste momenten. Klik op een foto om hem groot te bekijken.</p></div>
+<div style="display: flex; gap: 10px">
+<button type="button" onClick="{{ scrollPrev }}" aria-label="Vorige foto's" class="lb-icon-btn" style="flex: none; width: 48px; height: 48px; border-radius: 50%; border: 2px solid #00338D; background: #FFFFFF; color: #00338D; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"></path></svg></button>
+<button type="button" onClick="{{ scrollNext }}" aria-label="Volgende foto's" class="lb-icon-btn" style="flex: none; width: 48px; height: 48px; border-radius: 50%; border: 2px solid #00338D; background: #FFFFFF; color: #00338D; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></button>
+</div>
+</div>
+<div id="lb-foto-track" class="lb-foto-track" role="list" aria-label="Fotocarrousel vaartocht" style="display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; padding: 4px 2px 14px">
+<sc-for list="{{ photos }}" as="p" hint-placeholder-count="6">
+<button type="button" role="listitem" onClick="{{ p.open }}" aria-label="{{ p.label }}" class="lb-foto" style="flex: 0 0 calc((100% - 28px) / 3); scroll-snap-align: start; height: 240px; padding: 0; border: 0; border-radius: 16px; overflow: hidden; cursor: zoom-in; background: #D6DDEA; position: relative">
+<img src="{{ p.src }}" alt="" style="width: 100%; height: 100%; object-fit: cover; object-position: {{ p.pos }}; display: block">
+<span aria-hidden="true" class="lb-foto-zoom" style="position: absolute; right: 12px; bottom: 12px; width: 40px; height: 40px; border-radius: 50%; background: rgba(0, 51, 141, 0.85); display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="6"></circle><path d="M20 20l-4.2-4.2M11 8.5v5M8.5 11h5"></path></svg></span>
+</button>
+</sc-for>
+</div>
+<div style="display: flex; justify-content: center; margin-top: 18px">
+<button type="button" onClick="{{ openAll }}" class="lb-btn-primary" style="display: inline-flex; align-items: center; gap: 10px; padding: 14px 26px; border-radius: 999px; border: 0; background: #00338D; color: #FFFFFF; font-size: 17px; font-weight: 700; cursor: pointer"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect></svg>{{ totalLabel }}</button>
+</div>
+
+<sc-if value="{{ lbOpen }}" hint-placeholder-val="{{ false }}">
+<div role="dialog" aria-modal="true" aria-label="Foto vergroot" style="position: fixed; inset: 0; z-index: 200; background: rgba(8, 16, 40, 0.92); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 24px">
+<button type="button" onClick="{{ lbClose }}" aria-label="Sluiten" style="position: absolute; top: 18px; right: 18px; width: 48px; height: 48px; border-radius: 50%; border: 0; background: #FFFFFF; color: #00338D; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+<div style="display: flex; align-items: center; gap: 16px; max-width: 100%">
+<button type="button" onClick="{{ lbPrev }}" aria-label="Vorige foto" class="lb-lb-nav" style="flex: none; width: 52px; height: 52px; border-radius: 50%; border: 0; background: #EBB700; color: #00338D; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"></path></svg></button>
+<img src="{{ lbSrc }}" alt="{{ lbAlt }}" style="max-width: min(1100px, calc(100vw - 180px)); max-height: calc(100vh - 140px); width: auto; height: auto; border-radius: 12px; display: block; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5)">
+<button type="button" onClick="{{ lbNext }}" aria-label="Volgende foto" class="lb-lb-nav" style="flex: none; width: 52px; height: 52px; border-radius: 50%; border: 0; background: #EBB700; color: #00338D; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></button>
+</div>
+<div aria-live="polite" style="color: #FFFFFF; font-size: 16px; font-weight: 700; letter-spacing: 0.04em">{{ lbCount }}</div>
+</div>
+</sc-if>
+</section>
+
+<!-- FOOTER -->
+<div style="background: #FFFFFF; border-top: 1px solid #D6DDEA">
+<div style="max-width: 1200px; margin: 0 auto; padding: 32px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px">
+<img src="/_blob/63e7d255989add22a7805f5afb50724b" alt="Lions helpen! De Bommelerwaard" style="height: 96px; width: auto; display: block; padding: 12px 16px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px; font-size: 15px; font-weight: 700; color: #00338D">
+<span style="padding: 6px 12px; border-radius: 999px; background: #E5EDFF">#WeServe</span>
+<span style="padding: 6px 12px; border-radius: 999px; background: #E5EDFF">#Lionshelpen</span>
+<span style="padding: 6px 12px; border-radius: 999px; background: #E5EDFF">#Lionsclubs</span>
+</div>
+</div>
+</div>
+<footer style="background: #00338D; color: #D6E0F5; font-size: 16px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 18px; color: #FFFFFF">Lionsclub De Bommelerwaard</div>
+<div style="font-size: 14px; line-height: 1.6">De Flank 18<br>5301 JS Zaltbommel</div>
+<a href="mailto:contact@lionsbommelerwaard.nl" style="color: #EBB700; font-weight: 600; font-size: 14px">contact@lionsbommelerwaard.nl</a>
+<div style="display: flex; gap: 8px; margin-top: 20px">
+<a href="https://www.instagram.com/lions_club_bommelerwaard/" target="_blank" rel="noopener" aria-label="Instagram" class="lb-icon-btn" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #4D73C4; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.8"></circle></svg></a>
+<a href="https://www.facebook.com/lionsclubdebommelerwaard" target="_blank" rel="noopener" aria-label="Facebook" class="lb-icon-btn" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #4D73C4; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8"><path d="M15 3h-2.5A3.5 3.5 0 009 6.5V9H6.5v3.5H9V21h3.5v-8.5H15l.5-3.5h-3V7a1 1 0 011-1H15z"></path></svg></a>
+<a href="https://www.youtube.com/@lionsclubdebommelerwaard5744" target="_blank" rel="noopener" aria-label="YouTube" class="lb-icon-btn" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #4D73C4; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"></rect><path d="M10 9.5v5l4.5-2.5z"></path></svg></a>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="color: #FFFFFF; font-weight: 700; margin-bottom: 4px">Wat we doen</div>
+<a href="Main.dc.html#wat-we-doen" style="color: #D6E0F5">Evenementen</a><a href="Main.dc.html#wat-we-doen" style="color: #D6E0F5">Doorlopende acties</a><a href="Main.dc.html#wat-we-doen" style="color: #D6E0F5">Jongeren</a><a href="Main.dc.html#wat-we-doen" style="color: #D6E0F5">Internationaal</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="color: #FFFFFF; font-weight: 700; margin-bottom: 4px">Steun ons</div>
+<a href="Contact.dc.html#onderwerp-sponsor" style="color: #D6E0F5">Sponsor worden</a><a href="Statiegeld.dc.html#voordragen" style="color: #D6E0F5">Goed doel voordragen</a><a href="Statiegeld.dc.html#inleveren" style="color: #D6E0F5">Inleverpunten</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="color: #FFFFFF; font-weight: 700; margin-bottom: 4px">Over ons</div>
+<a href="OverOns.dc.html" style="color: #D6E0F5">De club</a><a href="OverOns.dc.html#bestuur" style="color: #D6E0F5">Bestuur</a><a href="OverOns.dc.html#lid-worden" style="color: #D6E0F5">Meehelpen</a><a href="Contact.dc.html" style="color: #D6E0F5">Contact</a>
+</div>
+</div>
+<div style="max-width: 1200px; margin: 0 auto; padding: 20px 24px 32px; border-top: 1px solid #1F4BA0; font-size: 14px"><div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px"><span>© 2026 Lionsclub De Bommelerwaard · onderdeel van Lions International · <a href="Privacy.dc.html" style="color: #D6E0F5">Privacyverklaring</a></span><span>Website door <a href="https://www.deregiekamer.nl" target="_blank" rel="noopener" style="color: #D6E0F5; font-weight: 700">De Regiekamer</a></span></div></div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4620}}'>
+class Component extends DCLogic {
+  menuVals() {
+    var self = this;
+    var o = !!(this.state && this.state.menuOpen);
+    return {
+      menuOpen: o,
+      menuClosed: !o,
+      menuExpanded: o ? 'true' : 'false',
+      menuLabel: o ? 'Menu sluiten' : 'Menu openen',
+      toggleMenu: function () { self.setState({ menuOpen: !o }); },
+      closeMenu: function () { self.setState({ menuOpen: false }); }
+    };
+  }
+  galleryVals() {
+    var self = this;
+    var st = this.state || {};
+    var lb = (typeof st.lb === 'number') ? st.lb : -1;
+    var N = PHOTOS.length;
+    var SHOW = 24;
+    var photos = PHOTOS.slice(0, SHOW).map(function (p, k) {
+      return { src: p[0], pos: p[2], label: 'Bekijk foto ' + (k + 1) + ' groot: ' + p[1], open: function () { self.setState({ lb: k }); } };
+    });
+    var scroll = function (dir) { try { var el = document.getElementById('lb-foto-track'); if (el) el.scrollBy({ left: dir * el.clientWidth * 0.9, behavior: 'smooth' }); } catch (e) {} };
+    return {
+      photos: photos,
+      scrollPrev: function () { scroll(-1); }, scrollNext: function () { scroll(1); },
+      totalLabel: 'Bekijk alle ' + N + ' foto\'s',
+      openAll: function () { self.setState({ lb: 0 }); },
+      lbCount: (lb + 1) + ' / ' + N,
+      lbOpen: lb > -1, lbSrc: lb > -1 ? PHOTOS[lb][0] : '', lbAlt: lb > -1 ? PHOTOS[lb][1] : '',
+      lbClose: function () { self.setState({ lb: -1 }); },
+      lbPrev: function () { self.setState({ lb: (lb - 1 + N) % N }); },
+      lbNext: function () { self.setState({ lb: (lb + 1) % N }); }
+    };
+  }
+  renderVals() { return Object.assign(this._rv0(), this.galleryVals()); }
+  _rv0() {
+    var self = this;
+    var sent = !!(this.state && this.state.sent);
+    return Object.assign(this.menuVals(), {
+      sent: sent, notSent: !sent,
+      submit: function (e) { if (e && e.preventDefault) e.preventDefault(); self.setState({ sent: true }); },
+      reset: function () { self.setState({ sent: false }); }
+    });
+  }
+}
+var PHOTOS = [
+[
+"/_blob/61a899a2ab3b692708e6d502ed72731d",
+"De rondvaartboot vaart over de Maas",
+"50% 50%"
+],
+[
+"/_blob/9dd7e1aa5138794ba42ed13a595614fe",
+"Gasten komen lachend van boord",
+"50% 40%"
+],
+[
+"/_blob/fe45a950a15fc9048b0ea07596418144",
+"Een gast danst enthousiast mee met de accordeonist",
+"55% 35%"
+],
+[
+"/_blob/cf953b5d071d7c5a85d8e258c92624f1",
+"Met de armen wijd op de voorplecht, richting de brug",
+"50% 50%"
+],
+[
+"/_blob/2818e8f4466c9d2f42cf6ad3cc486a18",
+"Een Lion lacht met een dienblad vol toetjes",
+"50% 35%"
+],
+[
+"/_blob/0a17b9c555c618e097df67370a5ab97f",
+"Een selfie van een Lion met een lachende gast",
+"50% 40%"
+],
+[
+"/_blob/5ce08680d05bcea6ecb2e2bc4b7a783e",
+"De accordeonist speelt tussen de tafels",
+"50% 40%"
+],
+[
+"/_blob/80f1cf43a5210a1fd34ea9c1b6715e48",
+"Een kus op de wang bij de haven",
+"50% 35%"
+],
+[
+"/_blob/69ba7eca545718bda4f50f3d78d40348",
+"Een Lion neemt een toefje slagroom",
+"50% 40%"
+],
+[
+"/_blob/c2573106855dfb13679027a7d9610652",
+"Lions in schort steken hun duim op bij de boot",
+"50% 50%"
+],
+[
+"/_blob/de2ad9ac2d03cf411776090201b70bb3",
+"Een Lion duwt een gast in rolstoel over de steiger",
+"50% 40%"
+],
+[
+"/_blob/27de591763929dc8723696f6e642a28d",
+"Gasten lopen over de versierde loopbrug",
+"50% 60%"
+],
+[
+"/_blob/da7cc3d36a11ebf3b510409d2f80532e",
+"Een Lion maakt een praatje met een gast en haar toetje",
+"50% 40%"
+],
+[
+"/_blob/9fc67443367e7bc58755ab331423332b",
+"Een begeleidster met kapiteinspet proost aan het raam",
+"50% 35%"
+],
+[
+"/_blob/fae8946bed10ad165f7cf31087aac51f",
+"Een stralende gast op het achterdek",
+"50% 40%"
+],
+[
+"/_blob/86add58069c6bd19af373e913dd29593",
+"Een lachende heer met zijn begeleidster",
+"50% 35%"
+],
+[
+"/_blob/920b9291874d9ef7b890ce294b1e2ed6",
+"Een lachende Lion met een dienblad vol drankjes en toetjes",
+"50% 35%"
+],
+[
+"/_blob/3dd11f250b0099e2eaa73941064eba73",
+"Gasten aan tafel in de salon met uitzicht op de Maas",
+"50% 50%"
+],
+[
+"/_blob/e693ebe564fb4fb8cb7bd08416db4064",
+"Een stralende gast komt van boord",
+"50% 40%"
+],
+[
+"/_blob/7aa6e596726a5cf9e4511579bfcee2e5",
+"De schipper in het stuurhuis",
+"50% 50%"
+],
+[
+"/_blob/40ea32b2e4be9f786806a4b841e0c3f1",
+"Een Lion en een gast wang aan wang voor de boot",
+"50% 40%"
+],
+[
+"/_blob/63700fd80fb69074889b3d5e7ed69d87",
+"Lions helpen een dame met rollator over de loopbrug",
+"50% 40%"
+],
+[
+"/_blob/8095d46ab24cc7f5e208b3da24a54238",
+"Een lachende Lion met een gast op zijn rollator bij de haven",
+"50% 30%"
+],
+[
+"/_blob/2864f2d53402c041eb6086370dbb6619",
+"Een Lion serveert soep aan boord",
+"50% 50%"
+],
+[
+"/_blob/2deb579c7cd97d5cc234e18945693aa8",
+"Een oudere heer en een vrijwilligster lachen samen bij de boot",
+"50% 50%"
+],
+[
+"/_blob/9e3d2841ae8812a8bb083157d9a73521",
+"De lachende accordeonist met strohoed in de salon van de Columbus",
+"60% 40%"
+],
+[
+"/_blob/a83be682fe66720c53836bc84ee52055",
+"De accordeonist loopt langs de tafels in de volle salon",
+"40% 45%"
+],
+[
+"/_blob/8d69eb213d0260e5b8804a04173f7526",
+"De accordeonist speelt voor een tafel gasten met uitzicht op de Maas",
+"50% 50%"
+],
+[
+"/_blob/822463497675259dd42504613c8b5883",
+"De accordeonist voor de Columbus naast de vlag Lions helpen! De Bommelerwaard",
+"50% 35%"
+],
+[
+"/_blob/c321e6c21581bd0eb5c25a3dc6e1bd81",
+"Vijf lachende deelnemers voor de boot",
+"50% 50%"
+],
+[
+"/_blob/f5345c3afd89fb976ffcf73e4d84d468",
+"Het stuurwiel in de stuurhut met uitzicht op de Maas en de brug",
+"50% 50%"
+],
+[
+"/_blob/3384993399ee9a626d7fd4965f104f51",
+"Een dame met rollator loopt over de versierde loopplank",
+"50% 30%"
+],
+[
+"/_blob/92ffe32b6c7f9995197599e5947fe86e",
+"Een lachende Lion brengt een dienblad met glazen rond",
+"50% 25%"
+],
+[
+"/_blob/02707b84bc2d841e76b87aca43880361",
+"Lachend echtpaar voor de Columbus",
+"50% 30%"
+],
+[
+"/_blob/edde8f2b43f505a1eeeda40f456092fc",
+"Een Lion duwt een dame in rolstoel over de steiger",
+"50% 40%"
+],
+[
+"/_blob/37169588a85560d1b616cccd2d429c62",
+"Een dame in rolstoel danst met een gast aan boord",
+"50% 35%"
+],
+[
+"/_blob/eacdeabd78c72599e64b7f3a1f8e3e86",
+"Een dame in rolstoel geniet van een toetje aan boord",
+"50% 35%"
+],
+[
+"/_blob/d3e3a7fcd197760ff109389d0c743460",
+"Een lachende heer met wandelstok bij de steiger",
+"50% 30%"
+],
+[
+"/_blob/038bf106b22d9ee0eb8c1c94329b7091",
+"Twee gasten en een Lion voor de Columbus",
+"50% 40%"
+],
+[
+"/_blob/4c26c18e522829e1b55c2d94018dba8e",
+"De volle salon aan boord",
+"50% 50%"
+],
+[
+"/_blob/d52c74d2e5d95204b9ba51fcec51768c",
+"Twee lachende dames op de steiger",
+"50% 40%"
+],
+[
+"/_blob/dacf61a208a4dd18f348c6986d644270",
+"Een Lion gaat rond met eten in de volle salon",
+"50% 50%"
+],
+[
+"/_blob/81b591962f4b57c1c53fc78050aee1ea",
+"Lachende gasten op de loopplank",
+"40% 40%"
+],
+[
+"/_blob/35fb7686e323f0c0bbec0939e7471209",
+"Twee dames bij de Columbus",
+"50% 40%"
+],
+[
+"/_blob/435a284d69d4b4cddd99605da88365e9",
+"Een dame met bril voor de boot",
+"50% 35%"
+],
+[
+"/_blob/ec8a8de30ee30ee930f42051602c67cc",
+"Gasten komen van boord bij de Columbus",
+"50% 40%"
+],
+[
+"/_blob/305d5d0ed305e8f12fe64ed2bfb6b803",
+"Een gast in rolstoel steekt zijn duim op",
+"50% 40%"
+],
+[
+"/_blob/4b2e44a1e3d9c6fd128624d708afaa43",
+"Een heer voor de Columbus terwijl gasten met rollator aan boord gaan",
+"50% 40%"
+],
+[
+"/_blob/0ba0f9cc0aca3d2a7bc23338b631c6dc",
+"Een Lion in schort met twee gasten voor de boot",
+"50% 35%"
+],
+[
+"/_blob/8f6ca57debd587b8f082a7b69e21a370",
+"Een heer in elektrische rolstoel met zijn begeleidster",
+"50% 40%"
+],
+[
+"/_blob/4f0d9e32a8080a111b08a1db518dba70",
+"Een lachende dame op de steiger",
+"50% 40%"
+],
+[
+"/_blob/45c7fe15fa5707a4f84d47480b9ef5e1",
+"Een glas fris en een toetje met uitzicht op de Maas",
+"50% 50%"
+],
+[
+"/_blob/5ad3913940581bc2e5ba43638e5e573a",
+"Gasten en een Lion zwaaien bij de haven",
+"50% 35%"
+],
+[
+"/_blob/751890f97307b4ab3a2947a1a3a1869e",
+"Een gast in rolstoel met begeleiders op de steiger",
+"50% 35%"
+],
+[
+"/_blob/545daee715176c0fa8b109a77b184cbe",
+"Drie lachende dames bij de haven",
+"50% 40%"
+],
+[
+"/_blob/43dece770cab1585fb5649e18a07cd5e",
+"Een lachende dame met begeleidster voor de boot",
+"50% 35%"
+],
+[
+"/_blob/48b6348873b4b54f6506288667d615cd",
+"Gasten gearmd van boord",
+"50% 40%"
+],
+[
+"/_blob/4f75d0ac7488d85759e570b791e67554",
+"Een groep lachende gasten voor de Columbus",
+"50% 40%"
+],
+[
+"/_blob/33da2eebdb67c4ddd8f418341913469c",
+"Een dame gearmd met haar begeleidster",
+"50% 35%"
+],
+[
+"/_blob/da15fbcd29ca1fd50ee9d7b7818f8f92",
+"Twee heren voor de Columbus",
+"50% 35%"
+],
+[
+"/_blob/bf9e676b80874cbd1049d3431c563576",
+"Drie gasten op de steiger",
+"50% 40%"
+],
+[
+"/_blob/b7d18c35997c9133b4d74a0c03a22405",
+"Twee heren van boord",
+"50% 35%"
+],
+[
+"/_blob/5bba233a8a48866b68cfee36cbbde916",
+"Een lachende dame bij de boot",
+"50% 35%"
+],
+[
+"/_blob/bdf4f520ccdb05dd7fff5e71dfa60f68",
+"Een gast voor de Columbus terwijl anderen van boord gaan",
+"50% 35%"
+],
+[
+"/_blob/72a2aef9eeee48448205b3805766f3cc",
+"Een Lion in schort met een dienblad bij de haven",
+"50% 30%"
+],
+[
+"/_blob/7d9d0f5a77e7b95f98edcb3e9e288c77",
+"Een Lion in schort met twee gasten",
+"50% 35%"
+],
+[
+"/_blob/cf50782914687c6f1d1c607b52cd2c39",
+"Gasten lopen over de steiger",
+"50% 50%"
+],
+[
+"/_blob/be0aeab0715b39b0b345b6c55e650af4",
+"Een dame met rollator over de versierde steiger",
+"50% 35%"
+],
+[
+"/_blob/bf2f5d0b2809aa63aece8ea138c0b4f2",
+"Een begeleidster met een lachende dame voor de boot",
+"50% 35%"
+],
+[
+"/_blob/c7b5d538949635068666f37ea075cc68",
+"Een lachend echtpaar voor de Columbus",
+"50% 40%"
+],
+[
+"/_blob/85461e8faa0da321f1d33781109cf372",
+"Een Lion achter de bar steekt zijn duim op",
+"50% 40%"
+],
+[
+"/_blob/40f6d9aa48bfdcbeb8c81b0eb2930c25",
+"Een heer en dame met Lions op de achtergrond bij de steiger",
+"50% 35%"
+],
+[
+"/_blob/0457f902af3ba1ea0e1a3c29bbe8a0d5",
+"Twee dames gearmd voor de Columbus",
+"50% 40%"
+],
+[
+"/_blob/6eb1c0d7cd005161f2833f2d1725feb2",
+"Een lachende dame en heer op de loopplank",
+"50% 35%"
+],
+[
+"/_blob/aa10e556558ee02b8101964553d59fdc",
+"Drie lachende dames voor de Columbus",
+"50% 40%"
+],
+[
+"/_blob/418859b54b6f22dc878696a232f3e683",
+"Een Lion met een gast in rolstoel en zijn vrouw",
+"50% 40%"
+],
+[
+"/_blob/bc726e6e2c140acf9284a4d27f604b90",
+"Lions achter de bar aan boord",
+"50% 45%"
+],
+[
+"/_blob/fdb5b668d6d016581420065ffe117405",
+"Een gast met pet en zonnebril met een Lion",
+"50% 30%"
+],
+[
+"/_blob/40c5ab9660522431279744695031557d",
+"Twee dames met rollator en een Lion bij de steiger",
+"50% 35%"
+],
+[
+"/_blob/6f64fe060e95835ff7066fe77be11052",
+"Gasten komen van boord, met een hapje in de hand",
+"50% 40%"
+],
+[
+"/_blob/d55c4c653307b79b5338362f00be03bd",
+"Drie lachende dames voor de boot",
+"50% 40%"
+],
+[
+"/_blob/ac4d0c9627f88756a60c3a2fe21b2ce0",
+"Twee heren komen van boord",
+"50% 40%"
+],
+[
+"/_blob/1b1f249357cdfd05dce2d63ca03b2cfe",
+"Het stuurhuis met uitzicht op de Maas",
+"50% 50%"
+],
+[
+"/_blob/6a61bc7c4b84badbd4ecc5a6c6c01c0d",
+"Een begeleider met een lachende dame met hoed",
+"50% 35%"
+],
+[
+"/_blob/82eda4181be0aa9b348f60de56ec266e",
+"Een Lion met twee gasten bij de haven",
+"50% 30%"
+],
+[
+"/_blob/d1d6bc9562a242cff1ce0e81494284a2",
+"Een gast en haar begeleidster lachen samen aan tafel",
+"50% 40%"
+],
+[
+"/_blob/53745ab722edf8d6109e6909678f199b",
+"Een Lion in geel shirt bij de boot",
+"50% 30%"
+],
+[
+"/_blob/1d33d07cbb1d963214033fa67d7b1b09",
+"Gasten aan tafel in de salon",
+"50% 50%"
+],
+[
+"/_blob/fb2c58b1929d9cb45da523e3b264531c",
+"Een gast in rolstoel met haar begeleider voor de boot",
+"50% 35%"
+],
+[
+"/_blob/e8ade22f92b6dcedb199ad636a46d8b2",
+"Twee dames proosten aan boord",
+"50% 40%"
+],
+[
+"/_blob/ef7b72b94ed824abe04c080bd11b21bd",
+"De soep wordt opgeschept",
+"50% 40%"
+],
+[
+"/_blob/dabe564d8bc4096baabc7d718496e166",
+"Lions met dienbladen op de trap",
+"50% 35%"
+],
+[
+"/_blob/bfea4070bdb8baada4dc5a10c7a156ee",
+"Een gast en haar begeleider op de loopplank",
+"50% 35%"
+],
+[
+"/_blob/7527b6d353589feb4d828b1613ab9d42",
+"Een grote tafel gasten aan de koffie",
+"50% 50%"
+],
+[
+"/_blob/6f1b6b2c663e7d35e5cb3382ceeccc6c",
+"Twee dames met hun begeleidster aan tafel bij het raam",
+"50% 50%"
+],
+[
+"/_blob/d210600c000f60bacde9e7834b3d5797",
+"Een begeleidster en een lachende gast bij de boot",
+"50% 30%"
+],
+[
+"/_blob/6709265fe22fd2ca4c07bb4b9be56cb8",
+"Er worden broodjes rondgedeeld aan boord",
+"50% 50%"
+],
+[
+"/_blob/cf1d9361fc26c6ed4bd6d5f731af6285",
+"Een gast met kapiteinspet",
+"50% 30%"
+],
+[
+"/_blob/86a0e646bb7e1e0fcfd2dea71c5505c9",
+"Gasten gaan aan boord van de versierde Columbus",
+"50% 50%"
+],
+[
+"/_blob/87eba914352f76cffcd61fc51ba66b3f",
+"De schipper en een Lion op de loopbrug",
+"50% 40%"
+],
+[
+"/_blob/7984cc0b66a11bd560c807c88f1f3959",
+"Lions aan een statafel met bitterballen",
+"50% 40%"
+],
+[
+"/_blob/7ea84539776555f0435fcf656fcd64f0",
+"Gasten aan tafel kijken verrast op",
+"50% 45%"
+],
+[
+"/_blob/c89ef4aa2b01540c4234f3d01e83e99d",
+"Drie gasten aan tafel bij het raam",
+"50% 35%"
+],
+[
+"/_blob/fde8998bc63bdc290ec60686b2b64c98",
+"Een gast met haar familie aan tafel",
+"50% 35%"
+],
+[
+"/_blob/29408670b27f79e4d40d3896b8f56829",
+"Een Lion tilt een lachende gast op",
+"50% 35%"
+]
+];
+</script>
+</body>
+</html>

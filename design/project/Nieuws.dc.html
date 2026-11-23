@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>Contact</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700;800&amp;display=swap">
+<style>
+@media (max-width:1100px){.lb-nav-desktop{display:none !important}.lb-nav-toggle{display:flex}}
+@media (min-width:1101px){.lb-mobile-panel{display:none !important}}
+.lb-topic{transition:background-color .18s ease,border-color .18s ease,color .18s ease}
+.lb-topic[aria-pressed="false"]:hover{background:#E8EDF5 !important;border-color:#00338D !important}
+.lb-topic:focus-visible{outline:3px solid #EBB700;outline-offset:2px}
+header.lb-sticky{position:sticky;top:0;z-index:60}
+section[id],nav[id]{scroll-margin-top:120px}
+.lb-btn,.lb-nav-link,.lb-tab,.lb-mtile,.lb-chip,.lb-icon-btn,.lb-filter{transition:background-color .18s ease,color .18s ease,border-color .18s ease,box-shadow .18s ease,transform .18s ease}
+.lb-btn:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(0,51,141,.22)}
+.lb-btn--blue:hover{background:#1A4AA3 !important}
+.lb-btn--yellow:hover{background:#F7CF45 !important;color:#002266 !important}
+.lb-btn--ghost:hover{background:#00338D !important;color:#FFFFFF !important}
+.lb-btn--ghost-light:hover{background:#FFFFFF !important;color:#00338D !important}
+.lb-nav-link{border-radius:10px}
+.lb-nav-link:hover{background:#E8EDF5 !important;color:#00338D !important}
+.lb-tab:hover{background:#EEF2F9 !important;color:#00338D !important}
+.lb-mtile:hover{background:#2B5FB8 !important;border-color:#EBB700 !important;transform:translateX(4px)}
+.lb-mtile[aria-current]:hover{background:#FFF6D6 !important}
+.lb-chip:hover{background:#FFFFFF !important}
+.lb-icon-btn:hover{background:#EBB700 !important}
+.lb-filter[aria-pressed="false"]:hover{background:#E8EDF5 !important;border-color:#00338D !important;color:#00338D !important}
+.lb-btn:focus-visible,.lb-nav-link:focus-visible,.lb-tab:focus-visible,.lb-mtile:focus-visible,.lb-chip:focus-visible,.lb-icon-btn:focus-visible,.lb-filter:focus-visible,.lb-nav-toggle:focus-visible{outline:3px solid #EBB700;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.lb-btn:hover,.lb-mtile:hover{transform:none}}
+.lb-nav-toggle{display:none;align-items:center;gap:10px;min-height:48px;padding:0 18px 0 14px;border-radius:999px;border:2px solid #00338D;background:#FFFFFF;color:#00338D;font:inherit;font-size:17px;font-weight:700;cursor:pointer}
+.lb-nav-toggle:hover{background:#F0F4FB}
+.lb-nav-toggle[aria-expanded="true"]{background:#00338D;color:#FFFFFF}
+@media (max-width:1040px){.lb-nav-desktop{display:none !important}.lb-nav-toggle{display:flex}}
+@media (min-width:1041px){.lb-mobile-panel{display:none !important}}
+@media (max-width:480px){.lb-logo{height:56px !important}}
+.lb-news{transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.lb-news:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,51,141,.16);border-color:#00338D !important}
+.lb-news:hover .lb-news-more{text-decoration:underline}.lb-news img{transition:transform .4s ease}.lb-news:hover img{transform:scale(1.05)}.lb-news:hover h2,.lb-news:hover h3{color:#00338D}@media (prefers-reduced-motion:reduce){.lb-news:hover img{transform:none}}
+.lb-news:focus-visible{outline:3px solid #EBB700;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.lb-news:hover{transform:none}}
+@media (max-width:600px){h1{font-size:clamp(32px,9vw,44px) !important;line-height:1.08 !important;overflow-wrap:break-word}}
+footer a{text-decoration:none;transition:color .18s ease}footer a:hover{color:#EBB700 !important}footer a[href^="mailto"]:hover{text-decoration:underline}footer a:focus-visible{outline:3px solid #EBB700;outline-offset:2px;border-radius:4px}
+body{margin:0;background:#E8EDF5}
+a{color:#00338D}a:hover{color:#002266}
+h1,h2,h3{font-family:'Helvetica Neue Condensed','Roboto Condensed','Arial Narrow',sans-serif;font-weight:700}
+</style>
+</helmet>
+<div style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #13203F; background: #E8EDF5; font-size: 18px; line-height: 1.55">
+
+<!-- HEADER -->
+<header class="lb-sticky" onMouseLeave="{{ closeMenu }}" style="background: #FFFFFF; border-bottom: 1px solid #D6DDEA">
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="Main.dc.html" style="display: flex; align-items: center; text-decoration: none">
+<img src="/_blob/63e7d255989add22a7805f5afb50724b" class="lb-logo" alt="Lions helpen! De Bommelerwaard – naar de homepage" style="height: 72px; width: auto; display: block; padding: 8px 12px">
+</a>
+<nav class="lb-nav-desktop" aria-label="Hoofdmenu" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px">
+<a href="Main.dc.html#wat-we-doen" class="lb-nav-link" style="padding: 12px 14px; text-decoration: none; color: #13203F; font-weight: 600">Wat we doen</a>
+<a href="Agenda.dc.html" class="lb-nav-link" style="padding: 12px 14px; text-decoration: none; color: #13203F; font-weight: 600">Agenda</a>
+<a href="Nieuws.dc.html" class="lb-nav-link" aria-current="page" style="padding: 12px 14px; text-decoration: none; color: #00338D; font-weight: 700; border-bottom: 3px solid #EBB700">Nieuws</a>
+<a href="OverOns.dc.html" class="lb-nav-link" style="padding: 12px 14px; text-decoration: none; color: #13203F; font-weight: 600">Over ons</a>
+<a href="Contact.dc.html" class="lb-nav-link" style="padding: 12px 14px; text-decoration: none; color: #13203F; font-weight: 600">Contact</a>
+<a href="Main.dc.html#steun" class="lb-btn lb-btn--blue" style="margin-left: 8px; padding: 12px 20px; border-radius: 999px; background: #00338D; color: #FFFFFF; text-decoration: none; font-weight: 700">Doe mee</a>
+</nav>
+<button type="button" class="lb-nav-toggle" aria-controls="lb-mobile-menu" aria-expanded="{{ menuExpanded }}" aria-label="{{ menuLabel }}" onClick="{{ toggleMenu }}">
+<sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></sc-if>
+<sc-if value="{{ menuClosed }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"></path></svg></sc-if>
+<span>Menu</span>
+</button>
+</div>
+<sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+<div id="lb-mobile-menu" class="lb-mobile-panel" style="background: #00338D; box-shadow: 0 18px 32px rgba(0, 31, 87, 0.28)">
+<nav aria-label="Hoofdmenu mobiel" style="max-width: 1200px; margin: 0 auto; padding: 20px 20px 28px; display: flex; flex-direction: column; gap: 10px">
+<a href="Main.dc.html#wat-we-doen" onClick="{{ closeMenu }}" class="lb-mtile" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 18px; background: #1A4AA3; border: 2px solid #2F5DB5; border-radius: 16px; text-decoration: none; color: #FFFFFF">
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 26px; line-height: 1.1">Wat we doen</span><span style="font-size: 15px; color: #D6E0F5">Evenementen, acties en jongeren</span></span>
+<span aria-hidden="true" style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: #EBB700; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00338D" stroke-width="2.6"><path d="M9 6l6 6-6 6"></path></svg></span>
+</a>
+<a href="Agenda.dc.html" onClick="{{ closeMenu }}" class="lb-mtile" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 18px; background: #1A4AA3; border: 2px solid #2F5DB5; border-radius: 16px; text-decoration: none; color: #FFFFFF">
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 26px; line-height: 1.1">Agenda</span><span style="font-size: 15px; color: #D6E0F5">Alle data op één plek</span></span>
+<span aria-hidden="true" style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: #EBB700; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00338D" stroke-width="2.6"><path d="M9 6l6 6-6 6"></path></svg></span>
+</a>
+<a href="Nieuws.dc.html" onClick="{{ closeMenu }}" aria-current="page" class="lb-mtile" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 18px; background: #FFFFFF; border: 2px solid #EBB700; border-radius: 16px; text-decoration: none; color: #00338D">
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 26px; line-height: 1.1">Nieuws</span><span style="font-size: 15px; color: #55565A">Opbrengsten en terugblikken</span></span>
+<span aria-hidden="true" style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: #EBB700; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00338D" stroke-width="2.6"><path d="M9 6l6 6-6 6"></path></svg></span>
+</a>
+<a href="OverOns.dc.html" onClick="{{ closeMenu }}" class="lb-mtile" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 18px; background: #1A4AA3; border: 2px solid #2F5DB5; border-radius: 16px; text-decoration: none; color: #FFFFFF">
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 26px; line-height: 1.1">Over ons</span><span style="font-size: 15px; color: #D6E0F5">De club en het bestuur</span></span>
+<span aria-hidden="true" style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: #EBB700; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00338D" stroke-width="2.6"><path d="M9 6l6 6-6 6"></path></svg></span>
+</a>
+<a href="Contact.dc.html" onClick="{{ closeMenu }}" class="lb-mtile" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 18px; background: #1A4AA3; border: 2px solid #2F5DB5; border-radius: 16px; text-decoration: none; color: #FFFFFF">
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 26px; line-height: 1.1">Contact</span><span style="font-size: 15px; color: #D6E0F5">Stel je vraag of meld je aan</span></span>
+<span aria-hidden="true" style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: #EBB700; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00338D" stroke-width="2.6"><path d="M9 6l6 6-6 6"></path></svg></span>
+</a>
+<a href="Main.dc.html#steun" onClick="{{ closeMenu }}" class="lb-btn lb-btn--yellow" style="margin-top: 10px; display: flex; justify-content: center; align-items: center; min-height: 54px; border-radius: 999px; background: #EBB700; color: #00338D; text-decoration: none; font-weight: 700; font-size: 18px">Doe mee</a>
+<div style="margin-top: 14px; padding-top: 18px; border-top: 1px solid #2F5DB5; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; font-size: 15px">
+<a href="mailto:contact@lionsbommelerwaard.nl" style="font-weight: 700; color: #FFFFFF">contact@lionsbommelerwaard.nl</a>
+<span style="display: flex; gap: 8px"><a href="#" aria-label="Instagram" class="lb-icon-btn" style="width: 44px; height: 44px; border-radius: 50%; background: rgba(255, 255, 255, 0.14); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.8"></circle></svg></a><a href="#" aria-label="Facebook" class="lb-icon-btn" style="width: 44px; height: 44px; border-radius: 50%; background: rgba(255, 255, 255, 0.14); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8"><path d="M15 3h-2.5A3.5 3.5 0 009 6.5V9H6.5v3.5H9V21h3.5v-8.5H15l.5-3.5h-3V7a1 1 0 011-1H15z"></path></svg></a><a href="#" aria-label="YouTube" class="lb-icon-btn" style="width: 44px; height: 44px; border-radius: 50%; background: rgba(255, 255, 255, 0.14); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"></rect><path d="M10 9.5v5l4.5-2.5z"></path></svg></a></span>
+</div>
+</nav>
+</div>
+</sc-if>
+</header>
+
+<!-- HERO -->
+<section style="background: #FFFFFF; border-bottom: 1px solid #D6DDEA">
+<div style="max-width: 1200px; margin: 0 auto; padding: 28px 24px 40px">
+<nav aria-label="Kruimelpad" style="font-size: 15px; color: #55565A; margin-bottom: 24px"><a href="Main.dc.html">Home</a> / <span style="color: #13203F">Nieuws</span></nav>
+<span style="font-size: 14px; font-weight: 700; color: #00338D; text-transform: uppercase; letter-spacing: 0.08em">Nieuws</span>
+<h1 style="margin: 8px 0 12px; font-size: 52px; line-height: 1.05; color: #00338D">Wat de Lions doen en opleveren</h1>
+<span aria-hidden="true" style="display: block; width: 72px; height: 5px; border-radius: 3px; background: #EBB700; margin-bottom: 16px"></span>
+<p style="margin: 0; font-size: 20px; max-width: 660px">Opbrengsten, terugblikken en aankondigingen van Lionsclub De Bommelerwaard. Zo zie je precies waar jouw steun naartoe gaat.</p>
+</div>
+</section>
+
+<!-- UITGELICHT -->
+<section style="max-width: 1200px; margin: 0 auto; padding: 40px 24px 8px">
+<a href="{{ top.href }}" class="lb-news" style="display: flex; flex-wrap: wrap; background: #FFFFFF; border: 2px solid #D6DDEA; border-radius: 24px; overflow: hidden; text-decoration: none; color: #13203F">
+<img src="{{ top.img }}" alt="{{ top.alt }}" style="flex: 1.3 1 460px; min-width: 0; width: 100%; height: 360px; object-fit: cover; object-position: {{ top.pos }}; display: block">
+<div style="flex: 1 1 340px; min-width: 0; padding: 32px; display: flex; flex-direction: column; gap: 14px; justify-content: center">
+<span style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center"><span style="font-size: 13px; font-weight: 700; padding: 4px 12px; border-radius: 999px; background: #EBB700; color: #00338D">Uitgelicht</span><span style="{{ top.tagStyle }}">{{ top.catLabel }}</span></span>
+<h2 style="margin: 0; font-size: 36px; line-height: 1.1">{{ top.title }}</h2>
+<p style="margin: 0; color: #3D3E42">{{ top.text }}</p>
+<span class="lb-news-more" style="font-weight: 700; color: #00338D">{{ top.cta }} →</span>
+</div>
+</a>
+</section>
+
+<!-- OVERZICHT -->
+<section id="overzicht" style="max-width: 1200px; margin: 0 auto; padding: 40px 24px 72px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 24px">
+<h2 style="margin: 0; font-size: 36px">Alle berichten</h2>
+<div role="group" aria-label="Filter op onderwerp" style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{ filters }}" as="f" hint-placeholder-count="4">
+<button type="button" onClick="{{ f.pick }}" aria-pressed="{{ f.pressed }}" class="lb-filter" style="{{ f.style }}">{{ f.label }} <span style="opacity: .7; font-weight: 600">{{ f.count }}</span></button>
+</sc-for>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px">
+<sc-for list="{{ items }}" as="n" hint-placeholder-count="6">
+<a href="{{ n.href }}" class="lb-news" style="background: #FFFFFF; border: 2px solid #D6DDEA; border-radius: 20px; overflow: hidden; text-decoration: none; color: #13203F; display: flex; flex-direction: column">
+<img src="{{ n.img }}" alt="{{ n.alt }}" style="height: 200px; width: 100%; object-fit: cover; object-position: {{ n.pos }}; display: block">
+<div style="padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 10px; flex: 1">
+<span style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center"><span style="{{ n.tagStyle }}">{{ n.catLabel }}</span><span style="font-size: 14px; color: #55565A">{{ n.date }}</span></span>
+<h3 style="margin: 0; font-size: 23px; line-height: 1.2">{{ n.title }}</h3>
+<p style="margin: 0; color: #55565A; font-size: 16px; flex: 1">{{ n.text }}</p>
+<span class="lb-news-more" style="font-weight: 700; color: #00338D; font-size: 16px">{{ n.cta }} →</span>
+</div>
+</a>
+</sc-for>
+</div>
+</section>
+
+<!-- VOLG ONS -->
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 24px 72px">
+<div style="background: #00338D; color: #FFFFFF; border-radius: 24px; padding: 36px 40px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between">
+<div style="flex: 1 1 420px; min-width: 0">
+<h2 style="margin: 0 0 6px; font-size: 32px">Niets missen?</h2>
+<p style="margin: 0; color: #D6E0F5">Volg ons op sociale media voor foto's en het laatste nieuws, of bekijk wat er binnenkort op de agenda staat.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<a href="Agenda.dc.html" class="lb-btn lb-btn--yellow" style="padding: 12px 22px; border-radius: 999px; background: #EBB700; color: #00338D; text-decoration: none; font-weight: 700">Naar de agenda</a>
+<a href="https://www.instagram.com/lions_club_bommelerwaard/" target="_blank" rel="noopener" class="lb-btn lb-btn--ghost-light" style="padding: 10px 18px; border-radius: 999px; border: 2px solid #FFFFFF; color: #FFFFFF; text-decoration: none; font-weight: 700">Instagram</a>
+<a href="https://www.facebook.com/lionsclubdebommelerwaard" target="_blank" rel="noopener" class="lb-btn lb-btn--ghost-light" style="padding: 10px 18px; border-radius: 999px; border: 2px solid #FFFFFF; color: #FFFFFF; text-decoration: none; font-weight: 700">Facebook</a>
+<a href="https://www.youtube.com/@lionsclubdebommelerwaard5744" target="_blank" rel="noopener" class="lb-btn lb-btn--ghost-light" style="padding: 10px 18px; border-radius: 999px; border: 2px solid #FFFFFF; color: #FFFFFF; text-decoration: none; font-weight: 700">YouTube</a>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<div style="background: #FFFFFF; border-top: 1px solid #D6DDEA">
+<div style="max-width: 1200px; margin: 0 auto; padding: 32px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px">
+<img src="/_blob/63e7d255989add22a7805f5afb50724b" alt="Lions helpen! De Bommelerwaard" style="height: 96px; width: auto; display: block; padding: 12px 16px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px; font-size: 15px; font-weight: 700; color: #00338D">
+<span style="padding: 6px 12px; border-radius: 999px; background: #E5EDFF">#WeServe</span>
+<span style="padding: 6px 12px; border-radius: 999px; background: #E5EDFF">#Lionshelpen</span>
+<span style="padding: 6px 12px; border-radius: 999px; background: #E5EDFF">#Lionsclubs</span>
+</div>
+</div>
+</div>
+<footer style="background: #00338D; color: #D6E0F5; font-size: 16px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 18px; color: #FFFFFF">Lionsclub De Bommelerwaard</div>
+<div style="font-size: 14px; line-height: 1.6">De Flank 18<br>5301 JS Zaltbommel</div>
+<a href="mailto:contact@lionsbommelerwaard.nl" style="color: #EBB700; font-weight: 600; font-size: 14px">contact@lionsbommelerwaard.nl</a>
+<div style="display: flex; gap: 8px; margin-top: 20px">
+<a href="https://www.instagram.com/lions_club_bommelerwaard/" target="_blank" rel="noopener" aria-label="Instagram" class="lb-icon-btn" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #4D73C4; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.8"></circle></svg></a>
+<a href="https://www.facebook.com/lionsclubdebommelerwaard" target="_blank" rel="noopener" aria-label="Facebook" class="lb-icon-btn" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #4D73C4; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8"><path d="M15 3h-2.5A3.5 3.5 0 009 6.5V9H6.5v3.5H9V21h3.5v-8.5H15l.5-3.5h-3V7a1 1 0 011-1H15z"></path></svg></a>
+<a href="https://www.youtube.com/@lionsclubdebommelerwaard5744" target="_blank" rel="noopener" aria-label="YouTube" class="lb-icon-btn" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #4D73C4; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"></rect><path d="M10 9.5v5l4.5-2.5z"></path></svg></a>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="color: #FFFFFF; font-weight: 700; margin-bottom: 4px">Wat we doen</div>
+<a href="Main.dc.html#wat-we-doen" style="color: #D6E0F5">Evenementen</a><a href="Main.dc.html#wat-we-doen" style="color: #D6E0F5">Doorlopende acties</a><a href="Main.dc.html#wat-we-doen" style="color: #D6E0F5">Jongeren</a><a href="Main.dc.html#wat-we-doen" style="color: #D6E0F5">Internationaal</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="color: #FFFFFF; font-weight: 700; margin-bottom: 4px">Steun ons</div>
+<a href="Contact.dc.html#onderwerp-sponsor" style="color: #D6E0F5">Sponsor worden</a><a href="Statiegeld.dc.html#voordragen" style="color: #D6E0F5">Goed doel voordragen</a><a href="Statiegeld.dc.html#inleveren" style="color: #D6E0F5">Inleverpunten</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="color: #FFFFFF; font-weight: 700; margin-bottom: 4px">Over ons</div>
+<a href="OverOns.dc.html" style="color: #D6E0F5">De club</a><a href="OverOns.dc.html#bestuur" style="color: #D6E0F5">Bestuur</a><a href="OverOns.dc.html#lid-worden" style="color: #D6E0F5">Meehelpen</a><a href="Contact.dc.html" style="color: #D6E0F5">Contact</a>
+</div>
+</div>
+<div style="max-width: 1200px; margin: 0 auto; padding: 20px 24px 32px; border-top: 1px solid #1F4BA0; font-size: 14px"><div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px"><span>© 2026 Lionsclub De Bommelerwaard · onderdeel van Lions International · <a href="Privacy.dc.html" style="color: #D6E0F5">Privacyverklaring</a></span><span>Website door <a href="https://www.deregiekamer.nl" target="_blank" rel="noopener" style="color: #D6E0F5; font-weight: 700">De Regiekamer</a></span></div></div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3300}}'>
+class Component extends DCLogic {
+  menuVals() {
+    var self = this;
+    var o = !!(this.state && this.state.menuOpen);
+    return {
+      menuOpen: o, menuClosed: !o,
+      menuExpanded: o ? 'true' : 'false',
+      menuLabel: o ? 'Menu sluiten' : 'Menu openen',
+      toggleMenu: function () { self.setState({ menuOpen: !o }); },
+      closeMenu: function () { self.setState({ menuOpen: false }); }
+    };
+  }
+  renderVals() {
+    var self = this;
+    var st = this.state || {};
+    var cat = st.cat || 'alle';
+    var cats = { evenement: ['Evenement', '#E5EDFF', '#00338D'], actie: ['Doorlopende actie', '#DFF1EE', '#00665B'], jongeren: ['Jongeren', '#FDF1C7', '#6B5200'], internationaal: ['Internationaal', '#E3ECF8', '#2B5FA8'] };
+    var all = ITEMS.map(function (n) {
+      var c = cats[n.cat];
+      return Object.assign({}, n, { catLabel: c[0], tagStyle: 'font-size: 13px; font-weight: 700; padding: 4px 12px; border-radius: 999px; background: ' + c[1] + '; color: ' + c[2] });
+    });
+    var top = all[0];
+    var rest = all.slice(1);
+    var base = 'min-height: 44px; padding: 0 16px; border-radius: 999px; font: inherit; font-size: 16px; font-weight: 700; cursor: pointer; ';
+    var defs = [['alle', 'Alles'], ['evenement', 'Evenementen'], ['actie', 'Doorlopende acties'], ['internationaal', 'Internationaal']];
+    var filters = defs.map(function (d) {
+      var on = cat === d[0];
+      var count = d[0] === 'alle' ? rest.length : rest.filter(function (n) { return n.cat === d[0]; }).length;
+      return { label: d[1], count: count, pressed: on ? 'true' : 'false', pick: function () { self.setState({ cat: d[0] }); },
+        style: base + (on ? 'background: #00338D; color: #FFFFFF; border: 2px solid #00338D;' : 'background: #FFFFFF; color: #13203F; border: 2px solid #D6DDEA;') };
+    }).filter(function (f) { return f.count > 0; });
+    var items = cat === 'alle' ? rest : rest.filter(function (n) { return n.cat === cat; });
+    return Object.assign(this.menuVals(), { top: top, filters: filters, items: items });
+  }
+}
+var ITEMS = [
+ {
+  "cat": "evenement",
+  "title": "Inschrijving Koekeloeretoere 2027 is geopend",
+  "text": "Op zondag 18 april 2027 rijden we weer. Deelname kost € 85 per persoon; de opbrengst gaat naar de vaartocht voor ouderen op de Columbus.",
+  "date": "Zondag 18 april 2027",
+  "img": "/_blob/38f3ebc7e9f46a479185eaa779711b59",
+  "alt": "Twee deelnemers zwaaien vanuit een rode cabrio op het pontje tijdens de Koekeloeretoere",
+  "pos": "60% 50%",
+  "cta": "Schrijf je in",
+  "href": "Activiteit.dc.html#meedoen"
+ },
+ {
+  "cat": "evenement",
+  "title": "Sponsors gezocht voor de Koekeloeretoere 2027",
+  "text": "Zet je bedrijf in de etalage bij zo'n 60 auto's en het publiek langs de kant. Er zijn pakketten vanaf € 100.",
+  "date": "",
+  "img": "/_blob/dbe23d1bb3da7ee7e868f77052c6fa63",
+  "alt": "Een rij klassieke auto's geparkeerd langs de dijk tijdens de Koekeloeretoere",
+  "pos": "50% 50%",
+  "cta": "Bekijk de pakketten",
+  "href": "KoekSponsor.dc.html"
+ },
+ {
+  "cat": "actie",
+  "title": "Statiegeldactie: € 730 voor Robin in actie tegen spierziekte",
+  "text": "Met de opbrengst van ingeleverde flesjes en blikjes steunden we Robin, via de actie Glazen Huis van NPO 3FM.",
+  "date": "",
+  "img": "/_blob/047fd314cb8fc8cea42e3467748a5d9c",
+  "alt": "Twee Lions-inzamelcontainers met oranje deksel en statiegeldsticker",
+  "pos": "50% 55%",
+  "cta": "Meer over de statiegeldactie",
+  "href": "Statiegeld.dc.html#doelen"
+ },
+ {
+  "cat": "actie",
+  "title": "Inzamelzuil voor vreemd en oud geld staat nu bij PLUS Rossum",
+  "text": "Oude munten en buitenlandse biljetten kun je voortaan inleveren bij de blauwe Lions-zuil bij de kassa’s. De opbrengst gaat naar oogzorg.",
+  "date": "Nieuw",
+  "img": "/_blob/b1e4171447037d41c44dc079537e2751",
+  "alt": "De inzamelzuil staat bij de bloemen, vlak bij de kassa's van PLUS Rossum",
+  "pos": "50% 50%",
+  "cta": "Zo werkt het",
+  "href": "VreemdGeld.dc.html"
+ },
+ {
+  "cat": "evenement",
+  "title": "Flight 20 wint de eerste Slag om Bommel",
+  "text": "De eerste stadsgolf door Zaltbommel leverde € 6.030 op voor jeugdinitiatieven. Bekijk de foto’s en download de uitslag.",
+  "date": "September 2026",
+  "img": "/_blob/ed423769fe311de965b1e82b1c7163db",
+  "alt": "De winnaar houdt de trofee omhoog",
+  "pos": "50% 30%",
+  "cta": "Uitslag en foto’s",
+  "href": "Slag.dc.html"
+ },
+ {
+  "cat": "evenement",
+  "title": "Zet hem in je agenda: De Slag om Bommel 2027",
+  "text": "De tweede editie van de stadsgolf voor het goede doel is op zaterdag 18 september 2027.",
+  "date": "Zaterdag 18 september 2027",
+  "img": "/_blob/c1457995c3a76d2ffaf1d3ef1cb7720c",
+  "alt": "Een golfer slaat af vanaf een matje in de muziektent in het park",
+  "pos": "50% 45%",
+  "cta": "Meer over de Slag om Bommel",
+  "href": "Slag.dc.html"
+ },
+ {
+  "cat": "internationaal",
+  "title": "Opnieuw kacheltjes geleverd in Oekraïne: teller staat op 3.200",
+  "text": "Met vier trucks zijn inmiddels zo'n 3.200 kacheltjes afgeleverd. Vanuit de Bommelerwaard werd ruim € 29.715 gedoneerd.",
+  "date": "",
+  "img": "/_blob/1cd4ba3b63fffbc137779d4fbae7582b",
+  "alt": "Een inwoner draagt een kacheltje weg bij een uitdeelpunt in Oekraïne",
+  "pos": "30% 50%",
+  "cta": "Lees over de kacheltjesactie",
+  "href": "Kachels.dc.html"
+ },
+ {
+  "cat": "evenement",
+  "title": "Koekeloeretoere 2026 bracht € 6.184 op",
+  "text": "De route voerde door de Betuwe en eindigde met een bourgondische barbecue bij Bistro In Petto in Rossum. De opbrengst ging naar de vaartocht voor ouderen.",
+  "date": "2026",
+  "img": "/_blob/a8503a5aa263be7281806b83267459d4",
+  "alt": "Een groene Morgan roadster en andere deelnemers op een bomenlaan",
+  "pos": "50% 50%",
+  "cta": "Over de Koekeloeretoere",
+  "href": "Activiteit.dc.html"
+ },
+ {
+  "cat": "evenement",
+  "title": "Varen met ouderen: zaterdag 19 juni 2027 weer aan boord van de Columbus",
+  "text": "Elk jaar gaan zo’n 150 ouderen uit de regio met ons mee voor een middag op het water, met lunch en muziek.",
+  "date": "Zaterdag 19 juni 2027",
+  "img": "/_blob/126a4f2abd7268d92809bd8b52144ffc",
+  "alt": "Een Lion helpt een lachende dame in een rolstoel over de loopplank",
+  "pos": "50% 40%",
+  "cta": "Meer over de vaartocht",
+  "href": "Varen.dc.html"
+ }
+];
+</script>
+</body>
+</html>

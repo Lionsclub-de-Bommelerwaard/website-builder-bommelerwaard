@@ -1,0 +1,23 @@
+{
+  "site_url": "https://www.lionsbommelerwaard.nl",
+  "site_name": "Lionsclub De Bommelerwaard",
+  "pages": [
+    { "design": "Main.dc.html",        "path": "/",                              "title": "Lionsclub De Bommelerwaard – Lions helpen!" },
+    { "design": "Agenda.dc.html",      "path": "/agenda/",                       "title": "Agenda" },
+    { "design": "Nieuws.dc.html",      "path": "/nieuws/",                       "title": "Nieuws" },
+    { "design": "OverOns.dc.html",     "path": "/over-ons/",                     "title": "Over ons" },
+    { "design": "Contact.dc.html",     "path": "/contact/",                      "title": "Contact" },
+    { "design": "Privacy.dc.html",     "path": "/privacy/",                      "title": "Privacyverklaring" },
+    { "design": "Activiteit.dc.html",  "path": "/koekeloeretoere/",              "title": "Koekeloeretoere" },
+    { "design": "KoekSponsor.dc.html", "path": "/koekeloeretoere/sponsoring/",   "title": "Sponsor de Koekeloeretoere" },
+    { "design": "VreemdGeld.dc.html",  "path": "/vreemd-en-oud-geld/",           "title": "Vreemd en oud geld" },
+    { "design": "Jeugd.dc.html",       "path": "/jeugduitwisseling/",            "title": "Jeugduitwisseling" },
+    { "design": "Varen.dc.html",       "path": "/varen-met-ouderen/",            "title": "Varen met ouderen" },
+    { "design": "Slag.dc.html",        "path": "/slag-om-bommel/",               "title": "De Slag om Bommel" },
+    { "design": "Fiets.dc.html",       "path": "/fietsenproject/",               "title": "Fietsenproject" },
+    { "design": "Statiegeld.dc.html",  "path": "/statiegeldactie/",              "title": "Statiegeldactie" },
+    { "design": "Kachels.dc.html",     "path": "/kacheltjes-oekraine/",          "title": "Kacheltjes voor Oekraïne" },
+    { "design": "Waal.dc.html",        "path": "/waaljutten/",                   "title": "Waaljutten" }
+  ],
+  "not_published": ["Sitemap.dc.html", "MobielMenu.dc.html", "Hover.dc.html"]
+}

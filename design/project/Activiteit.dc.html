@@ -1,0 +1,705 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>Koekeloeretoere activiteitpagina</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700;800&amp;display=swap">
+<style>
+.lb-card{transition:border-color .18s ease,box-shadow .18s ease,transform .18s ease}
+.lb-card:hover{border-color:#00338D !important;box-shadow:0 8px 20px rgba(0,51,141,.12);transform:translateY(-2px)}
+@media (max-width:1100px){.lb-nav-desktop{display:none !important}.lb-nav-toggle{display:flex}}
+@media (min-width:1101px){.lb-mobile-panel{display:none !important}}
+header.lb-sticky{position:sticky;top:0;z-index:60}
+section[id],nav[id]{scroll-margin-top:120px}
+.lb-btn,.lb-nav-link,.lb-tab,.lb-mtile,.lb-chip,.lb-icon-btn,.lb-filter{transition:background-color .18s ease,color .18s ease,border-color .18s ease,box-shadow .18s ease,transform .18s ease}
+.lb-btn:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(0,51,141,.22)}
+.lb-btn--blue:hover{background:#1A4AA3 !important}
+.lb-btn--yellow:hover{background:#F7CF45 !important;color:#002266 !important}
+.lb-btn--ghost:hover{background:#00338D !important;color:#FFFFFF !important}
+.lb-btn--ghost-light:hover{background:#FFFFFF !important;color:#00338D !important}
+.lb-nav-link{border-radius:10px}
+.lb-nav-link:hover{background:#E8EDF5 !important;color:#00338D !important}
+.lb-tab:hover{background:#EEF2F9 !important;color:#00338D !important}
+.lb-mtile:hover{background:#2B5FB8 !important;border-color:#EBB700 !important;transform:translateX(4px)}
+.lb-mtile[aria-current]:hover{background:#FFF6D6 !important}
+.lb-chip:hover{background:#FFFFFF !important}
+.lb-icon-btn:hover{background:#EBB700 !important}
+.lb-filter[aria-pressed="false"]:hover{background:#E8EDF5 !important;border-color:#00338D !important;color:#00338D !important}
+.lb-btn:focus-visible,.lb-nav-link:focus-visible,.lb-tab:focus-visible,.lb-mtile:focus-visible,.lb-chip:focus-visible,.lb-icon-btn:focus-visible,.lb-filter:focus-visible,.lb-nav-toggle:focus-visible{outline:3px solid #EBB700;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.lb-btn:hover,.lb-mtile:hover{transform:none}}
+.lb-nav-toggle{display:none;align-items:center;gap:10px;min-height:48px;padding:0 18px 0 14px;border-radius:999px;border:2px solid #00338D;background:#FFFFFF;color:#00338D;font:inherit;font-size:17px;font-weight:700;cursor:pointer}
+.lb-nav-toggle:hover{background:#F0F4FB}
+.lb-nav-toggle[aria-expanded="true"]{background:#00338D;color:#FFFFFF}
+@media (max-width:1040px){.lb-nav-desktop{display:none !important}.lb-nav-toggle{display:flex}}
+@media (min-width:1041px){.lb-mobile-panel{display:none !important}}
+@media (max-width:480px){.lb-logo{height:56px !important}}
+.lb-topic{transition:background-color .18s ease,border-color .18s ease}
+.lb-topic[aria-pressed="false"]:hover,button.lb-topic:not([aria-pressed]):hover{background:#E8EDF5 !important;border-color:#00338D !important}
+.lb-topic:focus-visible{outline:3px solid #EBB700;outline-offset:2px}
+@media (max-width:600px){h1{font-size:clamp(32px,9vw,44px) !important;line-height:1.08 !important;overflow-wrap:break-word}}
+footer a{text-decoration:none;transition:color .18s ease}footer a:hover{color:#EBB700 !important}footer a[href^="mailto"]:hover{text-decoration:underline}footer a:focus-visible{outline:3px solid #EBB700;outline-offset:2px;border-radius:4px}
+.lb-logo-tile{transition:box-shadow .18s ease,transform .18s ease}.lb-logo-tile:hover{box-shadow:0 8px 20px rgba(0,51,141,.12);transform:translateY(-1px)}
+.lb-video{transition:box-shadow .2s ease,transform .2s ease}.lb-video:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(0,51,141,.25)}.lb-video-play{transition:transform .2s ease}.lb-video:hover .lb-video-play{transform:scale(1.08)}.lb-video:focus-visible{outline:3px solid #EBB700;outline-offset:3px}
+.lb-foto{transition:transform .2s ease,box-shadow .2s ease}.lb-foto img{transition:transform .4s ease}.lb-foto:hover{box-shadow:0 12px 28px rgba(0,51,141,.22)}.lb-foto:hover img{transform:scale(1.05)}.lb-foto:focus-visible{outline:3px solid #EBB700;outline-offset:3px}.lb-foto-zoom{opacity:.85;transition:opacity .2s ease}.lb-foto:hover .lb-foto-zoom{opacity:1}
+.lb-foto-track::-webkit-scrollbar{height:8px}.lb-foto-track::-webkit-scrollbar-thumb{background:#C3D0E8;border-radius:4px}
+.lb-lb-nav:hover{background:#F7CF45 !important}
+@media (max-width:900px){.lb-foto{flex-basis:calc((100% - 14px) / 2) !important}}
+@media (max-width:560px){.lb-foto{flex-basis:85% !important;height:220px !important}.lb-lb-nav{width:44px !important;height:44px !important}}
+@media (prefers-reduced-motion:reduce){.lb-foto:hover img{transform:none}.lb-foto-track{scroll-behavior:auto !important}}
+body{margin:0;background:#E8EDF5}
+a{color:#00338D}a:hover{color:#002266}
+h1,h2,h3{font-family:'Helvetica Neue Condensed','Roboto Condensed','Arial Narrow',sans-serif;font-weight:700}
+</style>
+</helmet>
+<div style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #13203F; background: #E8EDF5; font-size: 18px; line-height: 1.55">
+
+<!-- HEADER -->
+<header class="lb-sticky" onMouseLeave="{{ closeMenu }}" style="background: #FFFFFF; border-bottom: 1px solid #D6DDEA">
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="Main.dc.html" style="display: flex; align-items: center; text-decoration: none">
+<img src="/_blob/63e7d255989add22a7805f5afb50724b" class="lb-logo" alt="Lions helpen! De Bommelerwaard – naar de homepage" style="height: 72px; width: auto; display: block; padding: 8px 12px">
+</a>
+<nav class="lb-nav-desktop" aria-label="Hoofdmenu" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px">
+<a href="Main.dc.html#wat-we-doen" class="lb-nav-link" style="padding: 12px 14px; text-decoration: none; color: #00338D; font-weight: 700; border-bottom: 3px solid {{accent}}">Wat we doen</a>
+<a href="Agenda.dc.html" class="lb-nav-link" style="padding: 12px 14px; text-decoration: none; color: #13203F; font-weight: 600">Agenda</a>
+<a href="Nieuws.dc.html" class="lb-nav-link" style="padding: 12px 14px; text-decoration: none; color: #13203F; font-weight: 600">Nieuws</a>
+<a href="OverOns.dc.html" class="lb-nav-link" style="padding: 12px 14px; text-decoration: none; color: #13203F; font-weight: 600">Over ons</a>
+<a href="Contact.dc.html" class="lb-nav-link" style="padding: 12px 14px; text-decoration: none; color: #13203F; font-weight: 600">Contact</a>
+<a href="Main.dc.html#steun" class="lb-btn lb-btn--blue" style="margin-left: 8px; padding: 12px 20px; border-radius: 999px; background: #00338D; color: #FFFFFF; text-decoration: none; font-weight: 700">Doe mee</a>
+</nav>
+<button type="button" class="lb-nav-toggle" aria-controls="lb-mobile-menu" aria-expanded="{{ menuExpanded }}" aria-label="{{ menuLabel }}" onClick="{{ toggleMenu }}">
+<sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></sc-if>
+<sc-if value="{{ menuClosed }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"></path></svg></sc-if>
+<span>Menu</span>
+</button>
+</div>
+<sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+<div id="lb-mobile-menu" class="lb-mobile-panel" style="background: #00338D; box-shadow: 0 18px 32px rgba(0, 31, 87, 0.28)">
+<nav aria-label="Hoofdmenu mobiel" style="max-width: 1200px; margin: 0 auto; padding: 20px 20px 28px; display: flex; flex-direction: column; gap: 10px">
+<a href="Main.dc.html#wat-we-doen" onClick="{{ closeMenu }}" aria-current="page" class="lb-mtile" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 18px; background: #FFFFFF; border: 2px solid #EBB700; border-radius: 16px; text-decoration: none; color: #00338D">
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 26px; line-height: 1.1">Wat we doen</span><span style="font-size: 15px; color: #55565A">Evenementen, acties en jongeren</span></span>
+<span aria-hidden="true" style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: #EBB700; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00338D" stroke-width="2.6"><path d="M9 6l6 6-6 6"></path></svg></span>
+</a>
+<a href="Agenda.dc.html" onClick="{{ closeMenu }}" class="lb-mtile" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 18px; background: #1A4AA3; border: 2px solid #2F5DB5; border-radius: 16px; text-decoration: none; color: #FFFFFF">
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 26px; line-height: 1.1">Agenda</span><span style="font-size: 15px; color: #D6E0F5">Alle data op één plek</span></span>
+<span aria-hidden="true" style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: #EBB700; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00338D" stroke-width="2.6"><path d="M9 6l6 6-6 6"></path></svg></span>
+</a>
+<a href="Nieuws.dc.html" onClick="{{ closeMenu }}" class="lb-mtile" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 18px; background: #1A4AA3; border: 2px solid #2F5DB5; border-radius: 16px; text-decoration: none; color: #FFFFFF">
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 26px; line-height: 1.1">Nieuws</span><span style="font-size: 15px; color: #D6E0F5">Opbrengsten en terugblikken</span></span>
+<span aria-hidden="true" style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: #EBB700; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00338D" stroke-width="2.6"><path d="M9 6l6 6-6 6"></path></svg></span>
+</a>
+<a href="OverOns.dc.html" onClick="{{ closeMenu }}" class="lb-mtile" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 18px; background: #1A4AA3; border: 2px solid #2F5DB5; border-radius: 16px; text-decoration: none; color: #FFFFFF">
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 26px; line-height: 1.1">Over ons</span><span style="font-size: 15px; color: #D6E0F5">De club en het bestuur</span></span>
+<span aria-hidden="true" style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: #EBB700; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00338D" stroke-width="2.6"><path d="M9 6l6 6-6 6"></path></svg></span>
+</a>
+<a href="Contact.dc.html" onClick="{{ closeMenu }}" class="lb-mtile" style="display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 18px; background: #1A4AA3; border: 2px solid #2F5DB5; border-radius: 16px; text-decoration: none; color: #FFFFFF">
+<span style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 26px; line-height: 1.1">Contact</span><span style="font-size: 15px; color: #D6E0F5">Stel je vraag of meld je aan</span></span>
+<span aria-hidden="true" style="flex: none; width: 36px; height: 36px; border-radius: 50%; background: #EBB700; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#00338D" stroke-width="2.6"><path d="M9 6l6 6-6 6"></path></svg></span>
+</a>
+<a href="Main.dc.html#steun" onClick="{{ closeMenu }}" class="lb-btn lb-btn--yellow" style="margin-top: 10px; display: flex; justify-content: center; align-items: center; min-height: 54px; border-radius: 999px; background: #EBB700; color: #00338D; text-decoration: none; font-weight: 700; font-size: 18px">Doe mee</a>
+<div style="margin-top: 14px; padding-top: 18px; border-top: 1px solid #2F5DB5; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; font-size: 15px">
+<a href="mailto:contact@lionsbommelerwaard.nl" style="font-weight: 700; color: #FFFFFF">contact@lionsbommelerwaard.nl</a>
+<span style="display: flex; gap: 8px"><a href="#" aria-label="Instagram" class="lb-icon-btn" style="width: 44px; height: 44px; border-radius: 50%; background: rgba(255, 255, 255, 0.14); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.8"></circle></svg></a><a href="#" aria-label="Facebook" class="lb-icon-btn" style="width: 44px; height: 44px; border-radius: 50%; background: rgba(255, 255, 255, 0.14); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8"><path d="M15 3h-2.5A3.5 3.5 0 009 6.5V9H6.5v3.5H9V21h3.5v-8.5H15l.5-3.5h-3V7a1 1 0 011-1H15z"></path></svg></a><a href="#" aria-label="YouTube" class="lb-icon-btn" style="width: 44px; height: 44px; border-radius: 50%; background: rgba(255, 255, 255, 0.14); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"></rect><path d="M10 9.5v5l4.5-2.5z"></path></svg></a></span>
+</div>
+</nav>
+</div>
+</sc-if>
+</header>
+
+<!-- HERO -->
+<section style="background: #00338D; color: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 28px 24px 64px">
+<nav aria-label="Kruimelpad" style="font-size: 15px; color: #D6E0F5; margin-bottom: 32px"><a href="Main.dc.html" style="color: #D6E0F5">Home</a> / <a href="Main.dc.html" style="color: #D6E0F5">Wat we doen</a> / <a href="Main.dc.html#wat-we-doen" style="color: #D6E0F5">Evenementen</a> / <span style="color: #FFFFFF">Koekeloeretoere</span></nav>
+<div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: stretch">
+<div style="flex: 2 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<span style="align-self: flex-start; font-size: 13px; font-weight: 700; padding: 4px 12px; border-radius: 999px; background: #E5EDFF; color: #00338D">Evenement</span>
+<h1 style="margin: 0; font-size: 60px; line-height: 1.02; font-weight: 800">Koekeloeretoere Toertocht</h1>
+<p style="margin: 0; font-size: 21px; color: #D6E0F5; max-width: 600px">Een dag rijplezier, lekker eten en gezelligheid door het Brabantse en Gelderse land, met de opbrengst voor het goede doel.</p>
+<img src="/_blob/38f3ebc7e9f46a479185eaa779711b59" alt="Twee deelnemers zwaaien vanuit een rode cabrio op het pontje tijdens de Koekeloeretoere" style="flex: 1; min-height: 280px; max-height: 420px; width: 100%; object-fit: cover; object-position: 60% 50%; border-radius: 20px; margin-top: 8px; display: block">
+</div>
+<aside aria-label="Kerngegevens" style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; color: #13203F; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 16px; align-self: flex-start">
+<h2 style="margin: 0; font-size: 22px">In het kort</h2>
+<dl style="margin: 0; display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); gap: 14px">
+<div style="border-bottom: 1px solid #D6DDEA; padding-bottom: 12px"><dt style="font-size: 14px; color: #55565A">Datum</dt><dd style="margin: 0; font-weight: 700">Zondag 18 april 2027<br><span style="font-weight: 400; font-size: 15px; color: #55565A">Start tussen 10.00 en 11.00 uur</span></dd></div>
+<div style="border-bottom: 1px solid #D6DDEA; padding-bottom: 12px"><dt style="font-size: 14px; color: #55565A">Start en finish</dt><dd style="margin: 0; font-weight: 700">Volgt zodra de route klaar is</dd></div>
+<div style="border-bottom: 1px solid #D6DDEA; padding-bottom: 12px"><dt style="font-size: 14px; color: #55565A">Route</dt><dd style="margin: 0; font-weight: 700">Ca. 100 à 120 km<br><span style="font-weight: 400; font-size: 15px; color: #55565A">4,5 à 5 uur inclusief stops en lunch</span></dd></div>
+<div style="border-bottom: 1px solid #D6DDEA; padding-bottom: 12px"><dt style="font-size: 14px; color: #55565A">Deelnemers</dt><dd style="margin: 0; font-weight: 700">Maximaal 60 equipes</dd></div>
+<div style="border-bottom: 1px solid #D6DDEA; padding-bottom: 12px"><dt style="font-size: 14px; color: #55565A">Deelname</dt><dd style="margin: 0; font-weight: 700">€ 85 p.p. all-in<br><span style="font-weight: 400; font-size: 15px; color: #55565A">Kinderen onder de 10 jaar 50% korting</span></dd></div>
+<div style=""><dt style="font-size: 14px; color: #55565A">Opbrengst gaat naar</dt><dd style="margin: 0; font-weight: 700">Vaartocht voor ouderen op de Columbus</dd></div>
+</dl>
+<a href="#meedoen" class="lb-btn lb-btn--blue" style="padding: 14px 20px; border-radius: 999px; background: #00338D; color: #FFFFFF; text-decoration: none; font-weight: 700; text-align: center">Schrijf je in</a>
+<a href="KoekSponsor.dc.html" class="lb-btn lb-btn--ghost" style="padding: 12px 20px; border-radius: 999px; border: 2px solid #00338D; color: #00338D; text-decoration: none; font-weight: 700; text-align: center">Word sponsor</a>
+</aside>
+</div>
+</div>
+</section>
+
+<!-- TABBLADEN -->
+<nav aria-label="Op deze pagina" style="background: #FFFFFF; border-bottom: 1px solid #D6DDEA">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 24px; display: flex; gap: 4px; overflow-x: auto">
+<a href="#over" class="lb-tab" style="padding: 18px 16px; white-space: nowrap; text-decoration: none; color: #00338D; font-weight: 700; border-bottom: 3px solid {{accent}}">Over de tocht</a>
+<a href="#verwachten" class="lb-tab" style="padding: 18px 16px; white-space: nowrap; text-decoration: none; color: #13203F; font-weight: 600">Wat je kunt verwachten</a>
+<a href="#meedoen" class="lb-tab" style="padding: 18px 16px; white-space: nowrap; text-decoration: none; color: #13203F; font-weight: 600">Meedoen</a>
+<a href="#sponsoren" class="lb-tab" style="padding: 18px 16px; white-space: nowrap; text-decoration: none; color: #13203F; font-weight: 600">Sponsoren</a>
+<a href="#antwoorden" class="lb-tab" style="padding: 18px 16px; white-space: nowrap; text-decoration: none; color: #13203F; font-weight: 600">Antwoorden 2026</a>
+<a href="#fotos" class="lb-tab" style="padding: 18px 16px; white-space: nowrap; text-decoration: none; color: #13203F; font-weight: 600">Foto's</a>
+</div>
+</nav>
+
+<!-- OVER -->
+<section id="over" style="max-width: 1200px; margin: 0 auto; padding: 64px 24px 32px; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 2 1 520px; min-width: 0">
+<h2 style="margin: 0 0 16px; font-size: 36px">Over de tocht</h2>
+<p style="margin: 0 0 16px">Op zondag 18 april 2027 rijdt de zesde Koekeloeretoere: een dag rijplezier, lekker eten en gezelligheid, met de opbrengst voor het goede doel. Oldtimers, cabrio's en snelle newtimers zijn welkom, met maximaal 60 equipes. Het is geen race maar een ontspannen toertocht van ca. 100 à 120 km door het Brabantse en Gelderse land.</p>
+<p style="margin: 0 0 16px">Elke equipe bestaat uit minimaal een bestuurder en een bijrijder/kaartlezer, eventueel met extra passagiers. Bij de aanmelding staan koffie en gebak klaar.</p>
+<p style="margin: 0; color: #55565A">In 2026 voerde de route vooral door de Betuwe, met onderweg volop te koekeloeren. De finish lag in de Bommelerwaard, bij Bistro In Petto in Rossum, waar we de dag afsloten met een gezellige bourgondische barbecue.</p>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<div style="background: #00338D; color: #FFFFFF; border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 14px; font-weight: 700; color: #EBB700; text-transform: uppercase; letter-spacing: 0.06em">Het goede doel</div>
+<div style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 24px; line-height: 1.15">Vaartocht voor ouderen in de Bommelerwaard</div>
+<p style="margin: 0; color: #D6E0F5; font-size: 16px">Een dag op het water voor ouderen en hun (mantel)zorgers, en waar mogelijk ook andere goede doelen in de regio. Kwetsbare mensen verbinden: dat is de missie!</p>
+<a href="Varen.dc.html" style="color: #EBB700; font-weight: 700; font-size: 16px; text-decoration: none">Meer over de vaartocht →</a>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #D6DDEA; border-radius: 18px; padding: 24px">
+<div style="font-size: 14px; font-weight: 700; color: #00338D; text-transform: uppercase; letter-spacing: 0.06em">Vorige editie</div>
+<div style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 40px; margin: 6px 0">€ 6.184</div>
+<div style="color: #55565A; font-size: 16px">opgehaald in 2026 voor de vaartocht voor ouderen op de Columbus</div>
+</div>
+</div>
+</section>
+
+<!-- VERWACHTEN -->
+<section id="verwachten" style="max-width: 1200px; margin: 0 auto; padding: 32px 24px 24px">
+<h2 style="margin: 0 0 20px; font-size: 36px">Wat je kunt verwachten</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px">
+<div style="background: #FFFFFF; border-radius: 18px; padding: 22px 24px; box-shadow: 0 10px 28px rgba(0, 51, 141, 0.08); display: flex; flex-direction: column; gap: 8px">
+<span aria-hidden="true" style="width: 48px; height: 48px; border-radius: 14px; background: #FDF1C7; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#00338D" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16M5 11a7 7 0 0014 0M9 7c0-1.5 1-2 1-3M13 7c0-1.5 1-2 1-3M8 20h8"></path></svg></span>
+<h3 style="margin: 4px 0 0; font-size: 21px">Bourgondisch karakter</h3>
+<p style="margin: 0; color: #55565A; font-size: 16px">Koffie en gebak bij de aanmelding, een foodybag voor onderweg, een lunchbuffet bij een restaurant op de route en een barbecue na aankomst.</p>
+</div>
+<div style="background: #FFFFFF; border-radius: 18px; padding: 22px 24px; box-shadow: 0 10px 28px rgba(0, 51, 141, 0.08); display: flex; flex-direction: column; gap: 8px">
+<span aria-hidden="true" style="width: 48px; height: 48px; border-radius: 14px; background: #FDF1C7; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#00338D" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 9a2.5 2.5 0 115 .5c0 1.5-2.5 2-2.5 3.5M12 17h.01M12 3a9 9 0 100 18 9 9 0 000-18z"></path></svg></span>
+<h3 style="margin: 4px 0 0; font-size: 21px">Leuke vragen onderweg</h3>
+<p style="margin: 0; color: #55565A; font-size: 16px">In het routeboek staan op verschillende plekken vragen en er zijn verrassende opdrachten. Aan het eind van de dag beoordeelt de jury de antwoorden en wacht er een ludieke prijs.</p>
+</div>
+<div style="background: #FFFFFF; border-radius: 18px; padding: 22px 24px; box-shadow: 0 10px 28px rgba(0, 51, 141, 0.08); display: flex; flex-direction: column; gap: 8px">
+<span aria-hidden="true" style="width: 48px; height: 48px; border-radius: 14px; background: #FDF1C7; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#00338D" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20l6-10 4 6 3-4 5 8zM16 7a2 2 0 100-4 2 2 0 000 4z"></path></svg></span>
+<h3 style="margin: 4px 0 0; font-size: 21px">Genieten van de omgeving</h3>
+<p style="margin: 0; color: #55565A; font-size: 16px">Een mooie route door het Brabantse en Gelderse land, met onderweg facultatieve rustpunten om te stoppen voor een drankje of een bezienswaardigheid.</p>
+</div>
+<div style="background: #FFFFFF; border-radius: 18px; padding: 22px 24px; box-shadow: 0 10px 28px rgba(0, 51, 141, 0.08); display: flex; flex-direction: column; gap: 8px">
+<span aria-hidden="true" style="width: 48px; height: 48px; border-radius: 14px; background: #FDF1C7; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#00338D" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19a2 2 0 100-4 2 2 0 000 4zM7 17h6a4 4 0 004-4V6M14 9l3-3 3 3"></path></svg></span>
+<h3 style="margin: 4px 0 0; font-size: 21px">Bolletje-pijltje-methode</h3>
+<p style="margin: 0; color: #55565A; font-size: 16px">Je rijdt de route met een routeboek volgens de bolletje-pijltje-methode. Eenvoudig te volgen, ook als je nog nooit een toertocht hebt gereden.</p>
+</div>
+</div>
+<div style="margin-top: 18px; display: flex; flex-wrap: wrap; gap: 18px">
+<div style="flex: 2 1 420px; min-width: 0; background: #FDF1C7; border: 1px solid #F3D97A; border-radius: 18px; padding: 22px 26px">
+<div style="font-weight: 700; font-size: 18px; margin-bottom: 8px">Inbegrepen bij € 85 p.p.</div>
+<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 6px 20px; font-size: 16px">
+<li style="display: flex; gap: 8px"><span aria-hidden="true" style="color: #3F6E0F; font-weight: 800">✓</span>Koffie en gebak bij de aanmelding</li>
+<li style="display: flex; gap: 8px"><span aria-hidden="true" style="color: #3F6E0F; font-weight: 800">✓</span>Rallyschild per auto</li>
+<li style="display: flex; gap: 8px"><span aria-hidden="true" style="color: #3F6E0F; font-weight: 800">✓</span>Routeboek</li>
+<li style="display: flex; gap: 8px"><span aria-hidden="true" style="color: #3F6E0F; font-weight: 800">✓</span>Foodybag voor onderweg</li>
+<li style="display: flex; gap: 8px"><span aria-hidden="true" style="color: #3F6E0F; font-weight: 800">✓</span>Lunchbuffet bij een restaurant op de route</li>
+<li style="display: flex; gap: 8px"><span aria-hidden="true" style="color: #3F6E0F; font-weight: 800">✓</span>Barbecue na aankomst</li>
+</ul>
+</div>
+<div style="flex: 1 1 260px; min-width: 0; background: #FFFFFF; border: 1px solid #D6DDEA; border-radius: 18px; padding: 22px 26px">
+<div style="font-weight: 700; font-size: 18px; margin-bottom: 8px">Niet inbegrepen</div>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: 16px; color: #3D3E42">
+<li>Drankjes tijdens en na de barbecue</li>
+<li>Koffiestops onderweg</li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- MEEDOEN -->
+<section id="meedoen" style="max-width: 1200px; margin: 0 auto; padding: 32px 24px">
+<h2 style="margin: 0 0 24px; font-size: 36px">Meedoen in 3 stappen</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
+<div style="background: #FFFFFF; border: 1px solid #D6DDEA; border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<span style="width: 44px; height: 44px; border-radius: 50%; background: {{accent}}; color: #00338D; font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 800; display: flex; align-items: center; justify-content: center">1</span>
+<h3 style="margin: 0; font-size: 21px">Schrijf je in</h3>
+<p style="margin: 0; color: #55565A; font-size: 16px">Vul het inschrijfformulier hieronder in voor jouw auto en equipe.</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #D6DDEA; border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<span style="width: 44px; height: 44px; border-radius: 50%; background: {{accent}}; color: #00338D; font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 800; display: flex; align-items: center; justify-content: center">2</span>
+<h3 style="margin: 0; font-size: 21px">Maak het bedrag over</h3>
+<p style="margin: 0; color: #55565A; font-size: 16px">Je deelname is definitief zodra je betaling binnen is.</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #D6DDEA; border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 10px">
+<span style="width: 44px; height: 44px; border-radius: 50%; background: {{accent}}; color: #00338D; font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 800; display: flex; align-items: center; justify-content: center">3</span>
+<h3 style="margin: 0; font-size: 21px">Ontvang je bevestiging</h3>
+<p style="margin: 0; color: #55565A; font-size: 16px">Per mail krijg je alle instructies voor de dag. Op 18 april: routeboek mee en koekeloeren maar!</p>
+</div>
+</div>
+<div id="inschrijven" style="margin-top: 24px; background: #FDF1C7; border: 1px solid #F3D97A; border-radius: 22px; padding: 32px; box-shadow: 0 10px 28px rgba(0, 51, 141, 0.08)">
+<sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
+<form onSubmit="{{ submit }}" style="display: flex; flex-direction: column; gap: 26px">
+<div><h3 style="margin: 0 0 4px; font-size: 30px">Inschrijfformulier</h3><p style="margin: 0; color: #55565A; font-size: 16px">Deelname kost € 85 per persoon all-in, kinderen onder de 10 jaar betalen de helft. Een inschrijving is voor bestuurder en bijrijder/kaartlezer (2 personen); extra inzittenden tel je hieronder op.</p></div>
+
+<fieldset style="margin: 0; border: 0; padding: 0">
+<legend style="padding: 0; margin-bottom: 12px; font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 24px">1. Jullie auto</legend>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 16px"><span>Naam bestuurder <span aria-hidden="true" style="color: #B00000">*</span></span><input type="text" required autocomplete="name" style="min-height: 48px; padding: 0 14px; border: 1px solid #C9D0DF; border-radius: 12px; font: inherit; font-weight: 400; background: #FFFFFF; color: #13203F"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 16px"><span>Naam bijrijder / kaartlezer <span aria-hidden="true" style="color: #B00000">*</span></span><input type="text" required style="min-height: 48px; padding: 0 14px; border: 1px solid #C9D0DF; border-radius: 12px; font: inherit; font-weight: 400; background: #FFFFFF; color: #13203F"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 16px"><span>E-mailadres <span aria-hidden="true" style="color: #B00000">*</span></span><input type="email" required autocomplete="email" style="min-height: 48px; padding: 0 14px; border: 1px solid #C9D0DF; border-radius: 12px; font: inherit; font-weight: 400; background: #FFFFFF; color: #13203F"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 16px"><span>Mobiel nummer <span aria-hidden="true" style="color: #B00000">*</span></span><input type="tel" required autocomplete="tel" inputmode="tel" placeholder="06 " style="min-height: 48px; padding: 0 14px; border: 1px solid #C9D0DF; border-radius: 12px; font: inherit; font-weight: 400; background: #FFFFFF; color: #13203F"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 16px">Merk en type auto<input type="text" style="min-height: 48px; padding: 0 14px; border: 1px solid #C9D0DF; border-radius: 12px; font: inherit; font-weight: 400; background: #FFFFFF; color: #13203F"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 16px"><span>Kenteken <span style="font-weight: 400; color: #55565A">(optioneel)</span></span><input type="text" autocomplete="off" style="min-height: 48px; padding: 0 14px; border: 1px solid #C9D0DF; border-radius: 12px; font: inherit; font-weight: 400; background: #FFFFFF; color: #13203F; text-transform: uppercase"></label>
+<div style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 16px"><span id="lbl-pers">Extra volwassenen in de auto <span style="font-weight: 400; color: #55565A">(naast bestuurder en bijrijder)</span></span>
+<div role="group" aria-labelledby="lbl-pers" style="display: flex; align-items: center; gap: 10px">
+<button type="button" onClick="{{ minPers }}" aria-label="Eén extra volwassene minder" class="lb-topic" style="width: 48px; height: 48px; border-radius: 50%; border: 2px solid #D6DDEA; background: #FFFFFF; color: #00338D; font: inherit; font-size: 24px; font-weight: 700; cursor: pointer">−</button>
+<output aria-live="polite" style="min-width: 40px; text-align: center; font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 28px; color: #00338D">{{ extra }}</output>
+<button type="button" onClick="{{ plusPers }}" aria-label="Eén extra volwassene meer" class="lb-topic" style="width: 48px; height: 48px; border-radius: 50%; border: 2px solid #D6DDEA; background: #FFFFFF; color: #00338D; font: inherit; font-size: 24px; font-weight: 700; cursor: pointer">+</button>
+<span style="font-weight: 400; color: #55565A">× € 85</span>
+</div></div>
+<div style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 16px"><span id="lbl-kids">Kinderen onder de 10 jaar <span style="font-weight: 400; color: #55565A">(50% korting)</span></span>
+<div role="group" aria-labelledby="lbl-kids" style="display: flex; align-items: center; gap: 10px">
+<button type="button" onClick="{{ minKids }}" aria-label="Eén kind minder" class="lb-topic" style="width: 48px; height: 48px; border-radius: 50%; border: 2px solid #D6DDEA; background: #FFFFFF; color: #00338D; font: inherit; font-size: 24px; font-weight: 700; cursor: pointer">−</button>
+<output aria-live="polite" style="min-width: 40px; text-align: center; font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 28px; color: #00338D">{{ kids }}</output>
+<button type="button" onClick="{{ plusKids }}" aria-label="Eén kind meer" class="lb-topic" style="width: 48px; height: 48px; border-radius: 50%; border: 2px solid #D6DDEA; background: #FFFFFF; color: #00338D; font: inherit; font-size: 24px; font-weight: 700; cursor: pointer">+</button>
+<span style="font-weight: 400; color: #55565A">× € 42,50</span>
+</div></div>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 16px; grid-column: 1 / -1"><span>Hoe heb je van de Koekeloeretoere gehoord? <span style="font-weight: 400; color: #55565A">(optioneel)</span></span><select style="min-height: 48px; padding: 0 14px; border: 1px solid #C9D0DF; border-radius: 12px; font: inherit; font-weight: 400; background: #FFFFFF; color: #13203F; padding: 0 12px"><option value="">Maak een keuze</option><option>Social media</option><option>Google</option><option>Mond-tot-mondreclame</option><option>Via iemand die ik ken</option><option>Ik heb eerder meegedaan</option><option>Anders</option></select></label>
+</div>
+</fieldset>
+
+<fieldset style="margin: 0; border: 0; padding: 0">
+<legend style="padding: 0; margin-bottom: 12px; font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 24px">2. Extra doneren voor het goede doel <span style="font-weight: 400; color: #55565A">(optioneel)</span></legend>
+<p style="margin: 0 0 12px; color: #55565A; font-size: 16px">Wil je naast de deelnamekosten iets extra geven voor de vaartocht voor ouderen op de Columbus? Elke euro gaat naar het goede doel.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<sc-for list="{{ gifts }}" as="g" hint-placeholder-count="5">
+<button type="button" onClick="{{ g.pick }}" aria-pressed="{{ g.pressed }}" class="lb-topic" style="{{ g.style }}">{{ g.label }}</button>
+</sc-for>
+</div>
+<sc-if value="{{ giftOther }}" hint-placeholder-val="{{ false }}">
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 16px; margin-top: 12px; max-width: 260px">Ander bedrag in euro<input type="number" min="1" step="1" inputmode="numeric" value="{{ giftOtherVal }}" onInput="{{ setGiftOther }}" style="min-height: 48px; padding: 0 14px; border: 1px solid #C9D0DF; border-radius: 12px; font: inherit; font-weight: 400; background: #FFFFFF; color: #13203F"></label>
+</sc-if>
+</fieldset>
+
+<fieldset style="margin: 0; border: 0; padding: 0">
+<legend style="padding: 0; margin-bottom: 12px; font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 24px">3. Ook sponsoren met je bedrijf? <span style="font-weight: 400; color: #55565A">(optioneel)</span></legend>
+<label style="display: flex; gap: 12px; align-items: flex-start; padding: 16px 18px; border-radius: 14px; border: 2px solid {{ wantBorder }}; background: #FFFFFF; cursor: pointer"><input type="checkbox" checked="{{ wantSp }}" onChange="{{ toggleWant }}" aria-controls="sponsoropties" style="width: 22px; height: 22px; margin: 2px 0 0; accent-color: #00338D; flex: none"><span><strong>Ja, ik wil ook sponsoren met mijn bedrijf</strong><br><span style="font-size: 15px; color: #55565A">Rij je mee namens een bedrijf? Dan kun je direct een sponsorpakket kiezen.</span></span></label>
+<sc-if value="{{ wantSp }}" hint-placeholder-val="{{ false }}">
+<div id="sponsoropties" style="margin-top: 12px; padding: 18px; border-radius: 14px; background: #FFFFFF">
+<p style="margin: 0 0 12px; color: #55565A; font-size: 16px">Kies een of meer pakketten. Sponsoring en deelname komen samen op één factuur op naam van je bedrijf. <a href="KoekSponsor.dc.html#pakketten" style="font-weight: 700">Bekijk wat elk pakket inhoudt</a></p>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 8px">
+<sc-for list="{{ spons }}" as="c" hint-placeholder-count="6">
+<label style="{{ c.style }}"><input type="checkbox" checked="{{ c.on }}" onChange="{{ c.toggle }}" style="width: 20px; height: 20px; margin: 0; accent-color: #00338D; flex: none"><span style="flex: 1">{{ c.name }}</span><span style="font-weight: 700; color: #00338D; white-space: nowrap">{{ c.price }}</span></label>
+</sc-for>
+</div>
+</div>
+</sc-if>
+</fieldset>
+
+<fieldset style="margin: 0; border: 0; padding: 0">
+<legend style="padding: 0; margin-bottom: 12px; font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 24px">4. Factuur</legend>
+<sc-if value="{{ invoiceFree }}" hint-placeholder-val="{{ true }}">
+<label style="display: flex; gap: 12px; align-items: flex-start; padding: 16px 18px; border-radius: 14px; border: 2px solid {{ invBorder }}; background: {{ invBg }}; cursor: pointer"><input type="checkbox" checked="{{ invoice }}" onChange="{{ toggleInvoice }}" style="width: 22px; height: 22px; margin: 2px 0 0; accent-color: #00338D; flex: none"><span><strong>Ik wil een factuur op naam van mijn bedrijf</strong><br><span style="font-size: 15px; color: #55565A">Op de factuur staan de deelname en een eventuele extra donatie.</span></span></label>
+</sc-if>
+<sc-if value="{{ invoiceForced }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; gap: 12px; align-items: flex-start; padding: 16px 18px; border-radius: 14px; border: 2px solid #00338D; background: #FFFFFF"><span aria-hidden="true" style="flex: none; width: 24px; height: 24px; border-radius: 6px; background: #00338D; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 15px">✓</span><span><strong>Je ontvangt één factuur op naam van je bedrijf</strong><br><span style="font-size: 15px; color: #55565A">Omdat je ook sponsort, zetten we deelname, sponsoring en een eventuele extra donatie samen op één factuur.</span></span></div>
+</sc-if>
+<sc-if value="{{ invoice }}" hint-placeholder-val="{{ false }}">
+<div style="margin-top: 12px; padding: 18px; border-radius: 14px; background: #FFFFFF; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 16px; grid-column: 1 / -1"><span>Bedrijfsnaam <span aria-hidden="true" style="color: #B00000">*</span></span><input type="text" required autocomplete="organization" style="min-height: 48px; padding: 0 14px; border: 1px solid #C9D0DF; border-radius: 12px; font: inherit; font-weight: 400; background: #FFFFFF; color: #13203F"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 16px; grid-column: 1 / -1"><span>Straat en huisnummer <span aria-hidden="true" style="color: #B00000">*</span></span><input type="text" required autocomplete="street-address" style="min-height: 48px; padding: 0 14px; border: 1px solid #C9D0DF; border-radius: 12px; font: inherit; font-weight: 400; background: #FFFFFF; color: #13203F"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 16px"><span>Postcode <span aria-hidden="true" style="color: #B00000">*</span></span><input type="text" required autocomplete="postal-code" style="min-height: 48px; padding: 0 14px; border: 1px solid #C9D0DF; border-radius: 12px; font: inherit; font-weight: 400; background: #FFFFFF; color: #13203F"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 16px"><span>Plaats <span aria-hidden="true" style="color: #B00000">*</span></span><input type="text" required autocomplete="address-level2" style="min-height: 48px; padding: 0 14px; border: 1px solid #C9D0DF; border-radius: 12px; font: inherit; font-weight: 400; background: #FFFFFF; color: #13203F"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 16px"><span>E-mailadres voor de factuur <span aria-hidden="true" style="color: #B00000">*</span></span><input type="email" required style="min-height: 48px; padding: 0 14px; border: 1px solid #C9D0DF; border-radius: 12px; font: inherit; font-weight: 400; background: #FFFFFF; color: #13203F"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 16px"><span>Referentie of ordernummer <span style="font-weight: 400; color: #55565A">(optioneel)</span></span><input type="text" style="min-height: 48px; padding: 0 14px; border: 1px solid #C9D0DF; border-radius: 12px; font: inherit; font-weight: 400; background: #FFFFFF; color: #13203F"></label>
+</div>
+</sc-if>
+</fieldset>
+
+<div style="border-radius: 16px; background: #FFFFFF; padding: 18px 20px; display: flex; flex-direction: column; gap: 6px; font-size: 16px">
+<div style="display: flex; justify-content: space-between; gap: 12px"><span>Deelname ({{ persLabel }} × € 85)</span><span style="font-weight: 700">{{ partTxt }}</span></div>
+<sc-if value="{{ hasKids }}" hint-placeholder-val="{{ false }}"><div style="display: flex; justify-content: space-between; gap: 12px"><span>Kinderen onder de 10 ({{ kids }} × € 42,50)</span><span style="font-weight: 700">{{ kidsTxt }}</span></div></sc-if>
+<sc-for list="{{ sponsLines }}" as="l" hint-placeholder-count="0"><div style="display: flex; justify-content: space-between; gap: 12px"><span>Sponsoring: {{ l.name }}</span><span style="font-weight: 700">{{ l.price }}</span></div></sc-for>
+<div style="display: flex; justify-content: space-between; gap: 12px"><span>Extra donatie goede doel</span><span style="font-weight: 700">{{ giftTxt }}</span></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; border-top: 1px solid #C9D0DF; padding-top: 8px; margin-top: 2px"><span style="font-weight: 700">{{ totalLabel }}</span><span style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 28px; color: #00338D">{{ totalTxt }}</span></div>
+</div>
+
+<label style="display: flex; gap: 12px; align-items: flex-start; font-size: 15px; color: #3D3E42"><input type="checkbox" required style="width: 22px; height: 22px; margin: 1px 0 0; accent-color: #00338D; flex: none"><span>Ik ga akkoord dat Lionsclub De Bommelerwaard mijn gegevens gebruikt voor deze inschrijving, zoals beschreven in de <a href="Privacy.dc.html" style="font-weight: 700">privacyverklaring</a>.</span></label>
+
+<div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: center">
+<button type="submit" class="lb-btn lb-btn--blue" style="min-height: 52px; padding: 0 30px; border: 0; border-radius: 999px; background: #00338D; color: #FFFFFF; font: inherit; font-weight: 700; font-size: 17px; cursor: pointer">Inschrijving versturen</button>
+<span style="font-size: 15px; color: #55565A"><span aria-hidden="true" style="color: #B00000">*</span> verplicht veld</span>
+</div>
+<sc-if value="{{ hasMain }}" hint-placeholder-val="{{ false }}"><p style="margin: 0; font-size: 15px; color: #55565A">Het hoofdsponsorschap is vanaf € 1.000. Het definitieve bedrag stemmen we samen met je af voordat de factuur verstuurd wordt.</p></sc-if>
+<p style="margin: 0; font-size: 16px; color: #55565A">{{ payNote }}</p>
+</form>
+</sc-if>
+<sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
+<div role="status" style="display: flex; flex-direction: column; align-items: flex-start; gap: 14px; padding: 8px 0">
+<span aria-hidden="true" style="width: 64px; height: 64px; border-radius: 50%; background: #E4F2D3; display: flex; align-items: center; justify-content: center"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#3F6E0F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>
+<h3 style="margin: 0; font-size: 30px">Bedankt voor je inschrijving!</h3>
+<p style="margin: 0; color: #3D3E42">{{ thanks }}</p>
+<button type="button" onClick="{{ reset }}" class="lb-btn lb-btn--ghost" style="min-height: 48px; padding: 0 22px; border-radius: 999px; border: 2px solid #00338D; background: #FFFFFF; color: #00338D; font: inherit; font-weight: 700; cursor: pointer">Nog een auto inschrijven</button>
+</div>
+</sc-if>
+</div>
+</section>
+
+<!-- SPONSOREN -->
+<section id="sponsoren" style="background: #FFFFFF; border-top: 1px solid #D6DDEA; border-bottom: 1px solid #D6DDEA; margin-top: 40px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 64px 24px">
+<h2 style="margin: 0 0 8px; font-size: 36px">Sponsor de Koekeloeretoere</h2>
+<p style="margin: 0 0 24px; color: #55565A; max-width: 680px">Laat je bedrijf zien aan zo'n 60 auto's met deelnemers en steun tegelijk de vaartocht voor ouderen op de Columbus.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
+<div style="border: 1px solid #D6DDEA; background: #E8EDF5; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 6px"><div style="font-weight: 700; font-size: 19px">Autobordje</div><div style="color: #55565A; font-size: 16px; flex: 1">Je logo op een bordje op elke deelnemende auto.</div><div style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 24px; color: #00338D">€ 250</div></div>
+<div style="border: 1px solid #D6DDEA; background: #E8EDF5; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 6px"><div style="font-weight: 700; font-size: 19px">Omslag routeboek</div><div style="color: #55565A; font-size: 16px; flex: 1">Logo plus kwart pagina advertentie op de omslag.</div><div style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 24px; color: #00338D">€ 175</div></div>
+<div style="border: 1px solid #D6DDEA; background: #E8EDF5; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 6px"><div style="font-weight: 700; font-size: 19px">Advertentie routeboek</div><div style="color: #55565A; font-size: 16px; flex: 1">Kwart pagina tussen de routebeschrijvingen.</div><div style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 24px; color: #00338D">€ 100</div></div>
+<div style="border: 1px solid #D6DDEA; background: #E8EDF5; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 6px"><div style="font-weight: 700; font-size: 19px">Dranghekbanner</div><div style="color: #55565A; font-size: 16px; flex: 1">Grote banner met je logo, inclusief drukwerk.</div><div style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 24px; color: #00338D">€ 150</div></div>
+<div style="border: 1px solid #D6DDEA; background: #E8EDF5; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 6px"><div style="font-weight: 700; font-size: 19px">Eigen reclame</div><div style="color: #55565A; font-size: 16px; flex: 1">Een reclameauto, of je eigen beachflag of banner.</div><div style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 24px; color: #00338D">€ 175</div></div>
+<div style="border: 2px solid #00338D; background: #FFFFFF; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 6px"><div style="font-weight: 700; font-size: 19px">Hoofdsponsor</div><div style="color: #55565A; font-size: 16px; flex: 1">Het complete pakket plus vermelding in de krant.</div><div style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 24px; color: #00338D">vanaf € 1.000</div></div>
+</div>
+<a href="KoekSponsor.dc.html" class="lb-btn lb-btn--blue" style="display: inline-block; margin-top: 24px; padding: 14px 24px; border-radius: 999px; background: #00338D; color: #FFFFFF; text-decoration: none; font-weight: 700">Kies je pakket en meld je aan</a>
+<h3 style="margin: 40px 0 6px; font-size: 26px">Met dank aan onze sponsoren</h3>
+<p style="margin: 0 0 18px; color: #55565A; max-width: 640px">De Koekeloeretoere is niets zonder de ondernemers die ons steunen. Enorm bedankt!</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px">
+<div class="lb-logo-tile" style="height: 100px; background: #FFFFFF; border: 1px solid #D6DDEA; border-radius: 14px; display: flex; align-items: center; justify-content: center; padding: 10px 18px; box-sizing: border-box"><img src="/_blob/8c64b367c85fc543a4630dce07e76d28" alt="3TAC" style="width: 139px; height: 49px; max-width: 100%; object-fit: contain; display: block"></div>
+<div class="lb-logo-tile" style="height: 100px; background: #1D498A; border-radius: 14px; display: flex; align-items: center; justify-content: center; padding: 10px 18px; box-sizing: border-box"><img src="/_blob/0e39b0a9b53ef990113770e92dbabba2" alt="Ahlmann" style="width: 114px; height: 59px; max-width: 100%; object-fit: contain; border-radius: 8px; display: block"></div>
+<div class="lb-logo-tile" style="height: 100px; background: #FFFFFF; border: 1px solid #D6DDEA; border-radius: 14px; display: flex; align-items: center; justify-content: center; padding: 10px 18px; box-sizing: border-box"><img src="/_blob/056a5e3ac1bf9119b2cc9ece2d8158bc" alt="Bakker van Keulen" style="width: 156px; height: 44px; max-width: 100%; object-fit: contain; display: block"></div>
+<div class="lb-logo-tile" style="height: 100px; background: #FFFFFF; border: 1px solid #D6DDEA; border-radius: 14px; display: flex; align-items: center; justify-content: center; padding: 10px 18px; box-sizing: border-box"><img src="/_blob/9be9e64faef47d036c661ecff89346e5" alt="Bistro In Petto" style="width: 126px; height: 54px; max-width: 100%; object-fit: contain; display: block"></div>
+<div class="lb-logo-tile" style="height: 100px; background: #FFFFFF; border: 1px solid #D6DDEA; border-radius: 14px; display: flex; align-items: center; justify-content: center; padding: 10px 18px; box-sizing: border-box"><img src="/_blob/3d6e8bef2e79a147449475dfb8973f43" alt="BM Bodem Management" style="width: 59px; height: 80px; max-width: 100%; object-fit: contain; display: block"></div>
+<div class="lb-logo-tile" style="height: 100px; background: #FFFFFF; border: 1px solid #D6DDEA; border-radius: 14px; display: flex; align-items: center; justify-content: center; padding: 10px 18px; box-sizing: border-box"><img src="/_blob/efdd2db4b4d52133efe8a229e44d2ac3" alt="De Regiekamer" style="width: 87px; height: 78px; max-width: 100%; object-fit: contain; display: block"></div>
+<div class="lb-logo-tile" style="height: 100px; background: #FFFFFF; border: 1px solid #D6DDEA; border-radius: 14px; display: flex; align-items: center; justify-content: center; padding: 10px 18px; box-sizing: border-box"><img src="/_blob/5dddd71b3b15dd686bc7299eb06ee42a" alt="Van der Ven" style="width: 137px; height: 50px; max-width: 100%; object-fit: contain; display: block"></div>
+<div class="lb-logo-tile" style="height: 100px; background: #FFFFFF; border: 1px solid #D6DDEA; border-radius: 14px; display: flex; align-items: center; justify-content: center; padding: 10px 18px; box-sizing: border-box"><img src="/_blob/bb53fac670ffaf82f8152a639fcf4730" alt="Waerde State" style="width: 151px; height: 45px; max-width: 100%; object-fit: contain; display: block"></div>
+</div>
+</div>
+</section>
+
+<!-- ANTWOORDEN -->
+<section id="antwoorden" style="max-width: 1200px; margin: 0 auto; padding: 64px 24px 24px">
+<h2 style="margin: 0 0 20px; font-size: 36px">Antwoorden 2026</h2>
+<a href="/_blob/5d1eeb0147a6df927aca949e3f83b671" download="Antwoorden Koekeloeretoere 2026.pdf" target="_blank" rel="noopener" class="lb-card" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; background: #FFFFFF; border: 1px solid #D6DDEA; border-radius: 18px; padding: 20px 24px; text-decoration: none; color: #13203F; max-width: 760px">
+<span style="display: flex; align-items: center; gap: 16px; min-width: 0">
+<span aria-hidden="true" style="flex: none; width: 52px; height: 52px; border-radius: 14px; background: #FDF1C7; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#00338D" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8z"></path><path d="M14 3v5h5M9 13h6M9 17h4"></path></svg></span>
+<span style="display: flex; flex-direction: column; gap: 2px; min-width: 0"><span style="font-weight: 700; font-size: 18px">Antwoordenformulier Koekeloeretoere 2026</span><span style="font-size: 15px; color: #55565A">Alle 19 antwoorden van de toertocht van 12 april 2026 · pdf, 1 pagina</span></span>
+</span>
+<span class="lb-btn lb-btn--blue" style="display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 999px; background: #00338D; color: #FFFFFF; font-weight: 700; font-size: 16px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"></path></svg>Download</span>
+</a>
+</section>
+
+<!-- FOTO'S -->
+<section id="fotos" style="max-width: 1200px; margin: 0 auto; padding: 48px 24px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 20px">
+<div><h2 style="margin: 0 0 4px; font-size: 36px">Foto's</h2><p style="margin: 0; color: #55565A; font-size: 16px">Klik op een foto om hem groot te bekijken.</p></div>
+<div style="display: flex; gap: 10px">
+<button type="button" onClick="{{ scrollPrev }}" aria-label="Vorige foto's" class="lb-icon-btn" style="flex: none; width: 48px; height: 48px; border-radius: 50%; border: 2px solid #00338D; background: #FFFFFF; color: #00338D; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"></path></svg></button>
+<button type="button" onClick="{{ scrollNext }}" aria-label="Volgende foto's" class="lb-icon-btn" style="flex: none; width: 48px; height: 48px; border-radius: 50%; border: 2px solid #00338D; background: #FFFFFF; color: #00338D; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></button>
+</div>
+</div>
+<div id="lb-foto-track" class="lb-foto-track" role="list" aria-label="Fotocarrousel Koekeloeretoere" style="display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; padding: 4px 2px 14px">
+<sc-for list="{{ photos }}" as="p" hint-placeholder-count="6">
+<button type="button" role="listitem" onClick="{{ p.open }}" aria-label="{{ p.label }}" class="lb-foto" style="flex: 0 0 calc((100% - 28px) / 3); scroll-snap-align: start; height: 240px; padding: 0; border: 0; border-radius: 16px; overflow: hidden; cursor: zoom-in; background: #D6DDEA; position: relative">
+<img src="{{ p.src }}" alt="" style="width: 100%; height: 100%; object-fit: cover; object-position: {{ p.pos }}; display: block">
+<span aria-hidden="true" class="lb-foto-zoom" style="position: absolute; right: 12px; bottom: 12px; width: 40px; height: 40px; border-radius: 50%; background: rgba(0, 51, 141, 0.85); display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="6"></circle><path d="M20 20l-4.2-4.2M11 8.5v5M8.5 11h5"></path></svg></span>
+</button>
+</sc-for>
+</div>
+
+<sc-if value="{{ lbOpen }}" hint-placeholder-val="{{ false }}">
+<div role="dialog" aria-modal="true" aria-label="Foto vergroot" style="position: fixed; inset: 0; z-index: 200; background: rgba(8, 16, 40, 0.92); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 24px">
+<button type="button" onClick="{{ lbClose }}" aria-label="Sluiten" style="position: absolute; top: 18px; right: 18px; width: 48px; height: 48px; border-radius: 50%; border: 0; background: #FFFFFF; color: #00338D; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+<div style="display: flex; align-items: center; gap: 16px; max-width: 100%">
+<button type="button" onClick="{{ lbPrev }}" aria-label="Vorige foto" class="lb-lb-nav" style="flex: none; width: 52px; height: 52px; border-radius: 50%; border: 0; background: #EBB700; color: #00338D; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"></path></svg></button>
+<img src="{{ lbSrc }}" alt="{{ lbAlt }}" style="max-width: min(1100px, calc(100vw - 180px)); max-height: calc(100vh - 140px); width: auto; height: auto; border-radius: 12px; display: block; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5)">
+<button type="button" onClick="{{ lbNext }}" aria-label="Volgende foto" class="lb-lb-nav" style="flex: none; width: 52px; height: 52px; border-radius: 50%; border: 0; background: #EBB700; color: #00338D; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></button>
+</div>
+</div>
+</sc-if>
+
+<h3 style="margin: 36px 0 16px; font-size: 26px">Video's</h3>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px">
+<a href="https://www.youtube.com/watch?v=NcjQiEBX1yM" target="_blank" rel="noopener" class="lb-video" style="display: flex; flex-direction: column; background: #00338D; color: #FFFFFF; border-radius: 18px; overflow: hidden; text-decoration: none">
+<span style="position: relative; display: block; height: 240px">
+<img src="/_blob/2564438ea7c18f4c366e98f7777dba2c" alt="Startbeeld van de video: een groene Mercedes-cabrio vertrekt bij de start" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%; display: block">
+<span aria-hidden="true" class="lb-video-play" style="position: absolute; left: 50%; top: 50%; width: 72px; height: 72px; margin: -36px 0 0 -36px; border-radius: 50%; background: #EBB700; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35)"><svg width="28" height="28" viewBox="0 0 24 24" fill="#00338D"><path d="M8 5.5v13l11-6.5z"></path></svg></span>
+<span style="position: absolute; left: 14px; top: 14px; padding: 4px 12px; border-radius: 999px; background: #FFFFFF; color: #00338D; font-size: 13px; font-weight: 800">2025</span>
+</span>
+<span style="padding: 20px 24px 24px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 24px; line-height: 1.15">Koekeloeretoere 2025</span>
+<span style="color: #D6E0F5; font-size: 16px">De start, de route en de gezelligheid onderweg van de editie 2025.</span>
+<span style="display: inline-flex; align-items: center; gap: 8px; font-weight: 700; margin-top: 2px; color: #EBB700">Bekijk op YouTube<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5"></path></svg><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)"> (opent in nieuw venster)</span></span>
+</span>
+</a>
+<a href="https://www.youtube.com/watch?v=JJP6TFsZmw8" target="_blank" rel="noopener" class="lb-video" style="display: flex; flex-direction: column; background: #00338D; color: #FFFFFF; border-radius: 18px; overflow: hidden; text-decoration: none">
+<span style="position: relative; display: block; height: 240px">
+<img src="/_blob/dbe23d1bb3da7ee7e868f77052c6fa63" alt="Klassieke auto's langs de dijk tijdens de Koekeloeretoere" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; display: block">
+<span aria-hidden="true" class="lb-video-play" style="position: absolute; left: 50%; top: 50%; width: 72px; height: 72px; margin: -36px 0 0 -36px; border-radius: 50%; background: #EBB700; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35)"><svg width="28" height="28" viewBox="0 0 24 24" fill="#00338D"><path d="M8 5.5v13l11-6.5z"></path></svg></span>
+<span style="position: absolute; left: 14px; top: 14px; padding: 4px 12px; border-radius: 999px; background: #FFFFFF; color: #00338D; font-size: 13px; font-weight: 800">2021</span>
+</span>
+<span style="padding: 20px 24px 24px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 800; font-size: 24px; line-height: 1.15">Koekeloeretoere 2021</span>
+<span style="color: #D6E0F5; font-size: 16px">Een terugblik op de editie 2021.</span>
+<span style="display: inline-flex; align-items: center; gap: 8px; font-weight: 700; margin-top: 2px; color: #EBB700">Bekijk op YouTube<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5"></path></svg><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)"> (opent in nieuw venster)</span></span>
+</span>
+</a>
+</div>
+</section>
+
+<!-- ANDERE ACTIVITEITEN -->
+<section style="background: #FFFFFF; border-top: 1px solid #D6DDEA">
+<div style="max-width: 1200px; margin: 0 auto; padding: 64px 24px">
+<h2 style="margin: 0 0 20px; font-size: 32px">Meer van de Lions</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px">
+<a href="Slag.dc.html" class="lb-card" style="padding: 22px; border: 1px solid #D6DDEA; border-radius: 16px; text-decoration: none; color: #13203F; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; font-weight: 700; color: #00338D">Evenement</span><span style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 20px">De Slag om Bommel</span><span style="color: #55565A; font-size: 16px">Stadsgolf in Zaltbommel</span></a>
+<a href="Varen.dc.html" class="lb-card" style="padding: 22px; border: 1px solid #D6DDEA; border-radius: 16px; text-decoration: none; color: #13203F; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; font-weight: 700; color: #00338D">Evenement</span><span style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 20px">Varen met ouderen</span><span style="color: #55565A; font-size: 16px">Een middag op de Maas</span></a>
+<a href="Statiegeld.dc.html" class="lb-card" style="padding: 22px; border: 1px solid #D6DDEA; border-radius: 16px; text-decoration: none; color: #13203F; display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px; font-weight: 700; color: #17633A">Doorlopende actie</span><span style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 20px">Statiegeldactie</span><span style="color: #55565A; font-size: 16px">Lever flesjes en blikjes in</span></a>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<div style="background: #FFFFFF; border-top: 1px solid #D6DDEA">
+<div style="max-width: 1200px; margin: 0 auto; padding: 32px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px">
+<img src="/_blob/63e7d255989add22a7805f5afb50724b" alt="Lions helpen! De Bommelerwaard" style="height: 96px; width: auto; display: block; padding: 12px 16px">
+<div style="display: flex; flex-wrap: wrap; gap: 8px; font-size: 15px; font-weight: 700; color: #00338D">
+<span style="padding: 6px 12px; border-radius: 999px; background: #E5EDFF">#WeServe</span>
+<span style="padding: 6px 12px; border-radius: 999px; background: #E5EDFF">#Lionshelpen</span>
+<span style="padding: 6px 12px; border-radius: 999px; background: #E5EDFF">#Lionsclubs</span>
+</div>
+</div>
+</div>
+<footer style="background: #00338D; color: #D6E0F5; font-size: 16px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 56px 24px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 18px; color: #FFFFFF">Lionsclub De Bommelerwaard</div>
+<div style="font-size: 14px; line-height: 1.6">De Flank 18<br>5301 JS Zaltbommel</div>
+<a href="mailto:contact@lionsbommelerwaard.nl" style="color: #EBB700; font-weight: 600; font-size: 14px">contact@lionsbommelerwaard.nl</a>
+<div style="display: flex; gap: 8px; margin-top: 20px">
+<a href="https://www.instagram.com/lions_club_bommelerwaard/" target="_blank" rel="noopener" aria-label="Instagram" class="lb-icon-btn" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #4D73C4; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.8"></circle></svg></a>
+<a href="https://www.facebook.com/lionsclubdebommelerwaard" target="_blank" rel="noopener" aria-label="Facebook" class="lb-icon-btn" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #4D73C4; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8"><path d="M15 3h-2.5A3.5 3.5 0 009 6.5V9H6.5v3.5H9V21h3.5v-8.5H15l.5-3.5h-3V7a1 1 0 011-1H15z"></path></svg></a>
+<a href="https://www.youtube.com/@lionsclubdebommelerwaard5744" target="_blank" rel="noopener" aria-label="YouTube" class="lb-icon-btn" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #4D73C4; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"></rect><path d="M10 9.5v5l4.5-2.5z"></path></svg></a>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="color: #FFFFFF; font-weight: 700; margin-bottom: 4px">Wat we doen</div>
+<a href="Main.dc.html#wat-we-doen" style="color: #D6E0F5">Evenementen</a><a href="Main.dc.html#wat-we-doen" style="color: #D6E0F5">Doorlopende acties</a><a href="Main.dc.html#wat-we-doen" style="color: #D6E0F5">Jongeren</a><a href="Main.dc.html#wat-we-doen" style="color: #D6E0F5">Internationaal</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="color: #FFFFFF; font-weight: 700; margin-bottom: 4px">Steun ons</div>
+<a href="Contact.dc.html#onderwerp-sponsor" style="color: #D6E0F5">Sponsor worden</a><a href="Statiegeld.dc.html#voordragen" style="color: #D6E0F5">Goed doel voordragen</a><a href="Statiegeld.dc.html#inleveren" style="color: #D6E0F5">Inleverpunten</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<div style="color: #FFFFFF; font-weight: 700; margin-bottom: 4px">Over ons</div>
+<a href="OverOns.dc.html" style="color: #D6E0F5">De club</a><a href="OverOns.dc.html#bestuur" style="color: #D6E0F5">Bestuur</a><a href="OverOns.dc.html#lid-worden" style="color: #D6E0F5">Meehelpen</a><a href="Contact.dc.html" style="color: #D6E0F5">Contact</a>
+</div>
+</div>
+<div style="max-width: 1200px; margin: 0 auto; padding: 20px 24px 32px; border-top: 1px solid #1F4BA0; font-size: 14px"><div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px"><span>© 2026 Lionsclub De Bommelerwaard · onderdeel van Lions International · <a href="Privacy.dc.html" style="color: #D6E0F5">Privacyverklaring</a></span><span>Website door <a href="https://www.deregiekamer.nl" target="_blank" rel="noopener" style="color: #D6E0F5; font-weight: 700">De Regiekamer</a></span></div></div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#EBB700","options":["#EBB700","#F2C94C","#7FB8FF"]},"$preview":{"width":1440,"height":6000}}'>
+class Component extends DCLogic {
+  menuVals() {
+    var self = this;
+    var o = !!(this.state && this.state.menuOpen);
+    return {
+      menuOpen: o,
+      menuClosed: !o,
+      menuExpanded: o ? 'true' : 'false',
+      menuLabel: o ? 'Menu sluiten' : 'Menu openen',
+      toggleMenu: function () { self.setState({ menuOpen: !o }); },
+      closeMenu: function () { self.setState({ menuOpen: false }); }
+    };
+  }
+  renderVals() {
+    var self = this;
+    var st = this.state || {};
+    var lb = (typeof st.lb === 'number') ? st.lb : -1;
+    var N = PHOTOS.length;
+    var photos = PHOTOS.map(function (p, k) {
+      return { src: p[0], pos: p[2], label: 'Bekijk foto ' + (k + 1) + ' groot: ' + p[1], open: function () { self.setState({ lb: k }); } };
+    });
+    var scroll = function (dir) { try { var el = document.getElementById('lb-foto-track'); if (el) el.scrollBy({ left: dir * el.clientWidth * 0.9, behavior: 'smooth' }); } catch (e) {} };
+    var extra = st.extra || 0;
+    var pers = 2 + extra;
+    var gift = st.gift || 0;
+    var giftOther = !!st.giftOther;
+    var otherVal = st.otherVal || '';
+    var wantSp = !!st.wantSp;
+    var sp = wantSp ? (st.sp || {}) : {};
+    var packs = [['bord', 'Autobordje', 250], ['omslag', 'Omslag routeboek', 175], ['advertentie', 'Advertentie routeboek', 100], ['dranghek', 'Dranghekbanner', 150], ['eigen', 'Eigen reclame', 175], ['hoofd', 'Hoofdsponsor', 1000]];
+    var spSum = 0, spN = 0;
+    packs.forEach(function (p) { if (sp[p[0]]) { spSum += p[2]; spN++; } });
+    var hasMain = !!sp.hoofd;
+    var forced = spN > 0;
+    var invoice = forced || !!st.invoice;
+    var sent = !!st.sent;
+    var fmt = function (n) { var e = Math.floor(n), c = Math.round((n - e) * 100); return '€ ' + String(e).replace(/\B(?=(\d{3})+(?!\d))/g, '.') + (c ? ',' + (c < 10 ? '0' : '') + c : ''); };
+    var giftAmt = giftOther ? Math.max(0, Math.round(Number(otherVal) || 0)) : gift;
+    var kids = st.kids || 0;
+    var kidsAmt = kids * 42.5;
+    var part = pers * 85;
+    var total = part + kidsAmt + spSum + giftAmt;
+    var base = 'min-height: 48px; padding: 0 20px; border-radius: 999px; font: inherit; font-size: 16px; font-weight: 700; cursor: pointer; ';
+    var on = 'background: #00338D; color: #FFFFFF; border: 2px solid #00338D;';
+    var off = 'background: #FFFFFF; color: #13203F; border: 2px solid #D6DDEA;';
+    var gifts = [[0, 'Geen extra'], [25, '€ 25'], [50, '€ 50'], [100, '€ 100'], ['x', 'Ander bedrag']].map(function (g) {
+      var sel = g[0] === 'x' ? giftOther : (!giftOther && gift === g[0]);
+      return { label: g[1], pressed: sel ? 'true' : 'false', style: base + (sel ? on : off),
+        pick: function () { if (g[0] === 'x') self.setState({ giftOther: true }); else self.setState({ giftOther: false, gift: g[0] }); } };
+    });
+    var pre = hasMain ? 'vanaf ' : '';
+    var parts = ['deelname'];
+    if (forced) parts.push('sponsoring');
+    if (giftAmt > 0) parts.push('je extra donatie');
+    var what = parts.length === 1 ? parts[0] : parts.slice(0, -1).join(', ') + ' en ' + parts[parts.length - 1];
+    var payNote = invoice
+      ? 'Je ontvangt binnen 2 werkdagen of eerder één factuur op naam van je bedrijf voor ' + what + '. Je inschrijving is definitief zodra de factuur is betaald.'
+      : 'Je inschrijving is definitief na betaling van ' + fmt(total) + ' op NL89 RABO 0930 0121 43 t.n.v. Lionsclub De Bommelerwaard, o.v.v. Toertocht Lions 2027 en je naam.';
+    var thanks = invoice
+      ? 'We sturen je binnen 2 werkdagen of eerder één factuur van ' + pre + fmt(total) + ' op naam van je bedrijf voor ' + what + '.' + (forced ? ' We nemen ook contact met je op over het aanleveren van je logo of advertentie.' : '') + ' De praktische informatie ontvang je per mail.'
+      : 'Maak ' + fmt(total) + ' over op NL89 RABO 0930 0121 43 t.n.v. Lionsclub De Bommelerwaard, o.v.v. Toertocht Lions 2027 en je naam. Je ontvangt de praktische informatie per mail.';
+    var spons = packs.map(function (p) {
+      var on = !!sp[p[0]];
+      return { name: p[1], price: (p[0] === 'hoofd' ? 'vanaf ' : '') + fmt(p[2]), on: on,
+        toggle: function () { var c = Object.assign({}, sp); c[p[0]] = !c[p[0]]; self.setState({ sp: c }); },
+        style: 'display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 8px 14px; border-radius: 12px; font-size: 16px; cursor: pointer; ' + (on ? 'background: #FFF8DD; border: 2px solid #00338D;' : 'background: #FFFFFF; border: 2px solid #D6DDEA;') };
+    });
+    var sponsLines = packs.filter(function (p) { return sp[p[0]]; }).map(function (p) { return { name: p[1], price: (p[0] === 'hoofd' ? 'vanaf ' : '') + fmt(p[2]) }; });
+    return Object.assign(this.menuVals(), {
+      accent: this.props.accent ?? '#EBB700',
+      photos: photos, photoCount: N,
+      scrollPrev: function () { scroll(-1); }, scrollNext: function () { scroll(1); },
+      lbOpen: lb > -1, lbSrc: lb > -1 ? PHOTOS[lb][0] : '', lbAlt: lb > -1 ? PHOTOS[lb][1] : '', lbCounter: (lb + 1) + ' / ' + N,
+      lbClose: function () { self.setState({ lb: -1 }); },
+      lbPrev: function () { self.setState({ lb: (lb - 1 + N) % N }); },
+      lbNext: function () { self.setState({ lb: (lb + 1) % N }); },
+      extra: extra,
+      persLabel: pers === 1 ? '1 persoon' : pers + ' personen',
+      kids: kids, hasKids: kids > 0, kidsTxt: fmt(kidsAmt),
+      minKids: function () { self.setState({ kids: Math.max(0, kids - 1) }); },
+      plusKids: function () { self.setState({ kids: Math.min(6, kids + 1) }); },
+      minPers: function () { self.setState({ extra: Math.max(0, extra - 1) }); },
+      plusPers: function () { self.setState({ extra: Math.min(6, extra + 1) }); },
+      gifts: gifts, giftOther: giftOther, giftOtherVal: otherVal,
+      setGiftOther: function (e) { self.setState({ otherVal: e && e.target ? e.target.value : '' }); },
+      invoice: invoice, invoiceForced: forced, invoiceFree: !forced,
+      wantSp: wantSp, wantBorder: wantSp ? '#00338D' : '#F3D97A',
+      toggleWant: function () { self.setState({ wantSp: !wantSp }); },
+      spons: spons, sponsLines: sponsLines, hasMain: hasMain,
+      totalLabel: 'Totaal',
+      toggleInvoice: function () { self.setState({ invoice: !invoice }); },
+      invBorder: invoice ? '#00338D' : '#F3D97A', invBg: '#FFFFFF',
+      partTxt: fmt(part), giftTxt: fmt(giftAmt), totalTxt: pre + fmt(total),
+      payNote: payNote, thanks: thanks,
+      sent: sent, notSent: !sent,
+      submit: function (e) { if (e && e.preventDefault) e.preventDefault(); self.setState({ sent: true }); },
+      reset: function () { self.setState({ sent: false, extra: 0, kids: 0, gift: 0, giftOther: false, otherVal: '', invoice: false, sp: {}, wantSp: false }); }
+    });
+  }
+}
+var PHOTOS = [
+[
+"/_blob/2564438ea7c18f4c366e98f7777dba2c",
+"De groene Mercedes-cabrio vertrekt bij de start, met de geblokte vlag",
+"50% 55%"
+],
+[
+"/_blob/576c027000b1db0b6518fd0814bc7b32",
+"Een goudkleurige Opel Manta GT rijdt langs de vrijwilliger met de geblokte vlag",
+"50% 50%"
+],
+[
+"/_blob/cbe610b81415f87407043bf713c29017",
+"Een vrijwilliger buigt zich naar een crèmekleurige Fiat 500 bij de start",
+"35% 50%"
+],
+[
+"/_blob/b5cedc82f3c357eafe38cb294c0cd80f",
+"Een groene MG-roadster komt aanrijden, met de geblokte vlag ernaast",
+"45% 55%"
+],
+[
+"/_blob/ada147cc7ca3f6bac60afb4e7790fdcb",
+"Een blauwe Porsche tussen de Lions-vlaggen en strobalen",
+"50% 55%"
+],
+[
+"/_blob/6a99ba22dddf79468ce6a792ed73347e",
+"Twee deelnemers voor het Koekeloeretoere-spandoek en de Lions-vlag",
+"50% 50%"
+],
+[
+"/_blob/44c18f35f151ed0d78fe94318dd6f5fe",
+"Een Fiat 500 rijdt voorbij de vrijwilliger met de vlag",
+"40% 50%"
+],
+[
+"/_blob/210636cde24aff7ce5423a847b20a141",
+"Een camperbus doet mee en de inzittenden zwaaien",
+"50% 55%"
+],
+[
+"/_blob/876a1a005928874c49a6e92c1f58e8a5",
+"Een rode cabrio met lachende bestuurster op de klinkerweg",
+"50% 60%"
+],
+[
+"/_blob/8a7112bdf01bbc7cc7f8f73b8f111b71",
+"De rode cabrio vertrekt bij Bistro In Petto, met de geblokte vlag",
+"50% 55%"
+],
+[
+"/_blob/4e1f15a4c21be566610a29356b296716",
+"Een vrijwilliger wijst de weg aan de inzittenden van de Mercedes-cabrio",
+"45% 50%"
+],
+[
+"/_blob/a0d9837a1f2f2cc20b5e219cd793d5e7",
+"Een oranje-zwarte Opel Manta bij de start",
+"35% 55%"
+],
+[
+"/_blob/f440b92848ffcd6516164e25ff81d717",
+"De groene MG-roadster bij de vrijwilliger met de vlag",
+"40% 55%"
+],
+[
+"/_blob/43fbcbdb20650173a5de1309853ad7d1",
+"De groene Mercedes-cabrio met lachende inzittenden bij de start",
+"50% 55%"
+],
+[
+"/_blob/eb9ed5ca8aa10594e583e56c8ba2b7b8",
+"Een donkerblauwe Bentley-cabrio vertrekt onder de geblokte vlag",
+"60% 55%"
+],
+[
+"/_blob/4ce6e15171d4ddc380e9a3799ae2e48d",
+"Een rij deelnemende auto's onder de bomen bij het Koekeloeretoere-spandoek",
+"50% 60%"
+],
+[
+"/_blob/38f3ebc7e9f46a479185eaa779711b59",
+"Twee deelnemers zwaaien vanuit een rode cabrio op het pontje",
+"60% 50%"
+],
+[
+"/_blob/dbe23d1bb3da7ee7e868f77052c6fa63",
+"Een rij klassieke auto's geparkeerd langs de dijk",
+"70% 50%"
+],
+[
+"/_blob/a8503a5aa263be7281806b83267459d4",
+"Een groene Morgan-roadster en andere deelnemers op een bomenlaan",
+"30% 50%"
+]
+];
+</script>
+</body>
+</html>

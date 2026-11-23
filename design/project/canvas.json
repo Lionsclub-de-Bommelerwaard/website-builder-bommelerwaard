@@ -1,0 +1,217 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Activiteit.dc.html": {
+      "expand": "fill",
+      "h": 6000,
+      "is_interactive": true,
+      "title": "3 · Activiteitpagina (voorbeeld: Koekeloeretoere)",
+      "w": 1440,
+      "x": 3040,
+      "y": 0
+    },
+    "Agenda.dc.html": {
+      "expand": "fill",
+      "h": 3600,
+      "is_interactive": true,
+      "title": "16 · Agenda",
+      "w": 1440,
+      "x": 22800,
+      "y": 0
+    },
+    "Contact.dc.html": {
+      "expand": "fill",
+      "h": 2400,
+      "is_interactive": true,
+      "title": "13 · Contact",
+      "w": 1440,
+      "x": 18240,
+      "y": 0
+    },
+    "Fiets.dc.html": {
+      "expand": "fill",
+      "h": 4820,
+      "is_interactive": true,
+      "title": "8 · Doorlopende actie (voorbeeld: Fietsenproject)",
+      "w": 1440,
+      "x": 10640,
+      "y": 0
+    },
+    "Hover.dc.html": {
+      "h": 1180,
+      "title": "1c · Hover-stijlen",
+      "w": 1440,
+      "x": 0,
+      "y": 2280
+    },
+    "Jeugd.dc.html": {
+      "expand": "fill",
+      "h": 4720,
+      "is_interactive": true,
+      "title": "5 · Jongeren (voorbeeld: Jeugduitwisseling)",
+      "w": 1440,
+      "x": 6080,
+      "y": 0
+    },
+    "Kachels.dc.html": {
+      "expand": "fill",
+      "h": 4720,
+      "is_interactive": true,
+      "title": "10 · Internationaal (voorbeeld: Kacheltjes voor Oekraïne)",
+      "w": 1440,
+      "x": 13680,
+      "y": 0
+    },
+    "KoekSponsor.dc.html": {
+      "expand": "fill",
+      "h": 3900,
+      "is_interactive": true,
+      "title": "3b · Sponsoring Koekeloeretoere",
+      "w": 1440,
+      "x": 3040,
+      "y": 6140
+    },
+    "Main.dc.html": {
+      "expand": "fill",
+      "h": 4700,
+      "is_interactive": true,
+      "title": "2 · Homepage",
+      "w": 1440,
+      "x": 1520,
+      "y": 0
+    },
+    "MobielMenu.dc.html": {
+      "h": 1000,
+      "title": "1b · Mobiel menu",
+      "w": 1000,
+      "x": 0,
+      "y": 1160
+    },
+    "Nieuws.dc.html": {
+      "expand": "fill",
+      "h": 3300,
+      "is_interactive": true,
+      "title": "15 · Nieuwsoverzicht",
+      "w": 1440,
+      "x": 21280,
+      "y": 0
+    },
+    "OverOns.dc.html": {
+      "expand": "fill",
+      "h": 5000,
+      "is_interactive": true,
+      "title": "12 · Over ons",
+      "w": 1440,
+      "x": 16720,
+      "y": 0
+    },
+    "Privacy.dc.html": {
+      "expand": "fill",
+      "h": 3600,
+      "is_interactive": true,
+      "title": "14 · Privacyverklaring",
+      "w": 1440,
+      "x": 19760,
+      "y": 0
+    },
+    "Sitemap.dc.html": {
+      "h": 1040,
+      "title": "1 · Nieuwe indeling",
+      "w": 1440,
+      "x": 0,
+      "y": 0
+    },
+    "Slag.dc.html": {
+      "expand": "fill",
+      "h": 5820,
+      "is_interactive": true,
+      "title": "7 · Evenement (voorbeeld: De Slag om Bommel)",
+      "w": 1440,
+      "x": 9120,
+      "y": 0
+    },
+    "Statiegeld.dc.html": {
+      "expand": "fill",
+      "h": 4920,
+      "is_interactive": true,
+      "title": "9 · Doorlopende actie (voorbeeld: Statiegeldactie)",
+      "w": 1440,
+      "x": 12160,
+      "y": 0
+    },
+    "Varen.dc.html": {
+      "expand": "fill",
+      "h": 6300,
+      "is_interactive": true,
+      "title": "6 · Evenement (voorbeeld: Varen met ouderen)",
+      "w": 1440,
+      "x": 7600,
+      "y": 0
+    },
+    "VreemdGeld.dc.html": {
+      "expand": "fill",
+      "h": 4120,
+      "is_interactive": true,
+      "title": "4 · Doorlopende actie (voorbeeld: Vreemd en oud geld)",
+      "w": 1440,
+      "x": 4560,
+      "y": 0
+    },
+    "Waal.dc.html": {
+      "expand": "fill",
+      "h": 3120,
+      "is_interactive": true,
+      "title": "11 · Doorlopende actie (voorbeeld: Waaljutten)",
+      "w": 1440,
+      "x": 15200,
+      "y": 0
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-10-29T11:30:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "view": "canvas"
+  },
+  "notes": {
+    "t1": {
+      "kind": "title1",
+      "maxW": 8000,
+      "text": "Voorstel nieuwe site · Lionsclub De Bommelerwaard",
+      "w": 240,
+      "x": 0,
+      "y": -300
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "Sitemap.dc.html",
+    "Activiteit.dc.html",
+    "KoekSponsor.dc.html",
+    "VreemdGeld.dc.html",
+    "Jeugd.dc.html",
+    "Varen.dc.html",
+    "Slag.dc.html",
+    "MobielMenu.dc.html",
+    "Fiets.dc.html",
+    "Statiegeld.dc.html",
+    "Kachels.dc.html",
+    "Waal.dc.html",
+    "Hover.dc.html",
+    "OverOns.dc.html",
+    "Contact.dc.html",
+    "Privacy.dc.html",
+    "Nieuws.dc.html",
+    "Agenda.dc.html"
+  ],
+  "pages": [
+    {
+      "id": "page-1",
+      "name": "Page 1"
+    }
+  ],
+  "title": "Lions Bommelerwaard – nieuwe site"
+}

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>Hover-stijlen</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700;800&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 1440px; height: 1180px; box-sizing: border-box; padding: 48px 56px; background: #E8EDF5; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #13203F; display: flex; flex-direction: column; gap: 24px">
+<div>
+<div style="font-size: 15px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #00338D">Interactie</div>
+<h1 style="margin: 4px 0 0; font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-size: 40px; font-weight: 800">Hover-stijlen: links in rust, rechts bij hover</h1>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px">
+
+<div style="background: #FFFFFF; border: 1px solid #D6DDEA; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: 22px">Knoppen op licht</h2>
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px 24px; align-items: center">
+<span style="font-size: 13px; font-weight: 700; color: #55565A">Rust</span><span style="font-size: 13px; font-weight: 700; color: #55565A">Hover: lichter blauw, licht omhoog met schaduw</span>
+<span style="justify-self: start; padding: 14px 24px; border-radius: 999px; background: #00338D; color: #FFFFFF; font-weight: 700">Schrijf je in</span>
+<span style="justify-self: start; padding: 14px 24px; border-radius: 999px; background: #1A4AA3; color: #FFFFFF; font-weight: 700; transform: translateY(-1px); box-shadow: 0 6px 16px rgba(0,51,141,.22)">Schrijf je in</span>
+<span style="justify-self: start; padding: 14px 24px; border-radius: 999px; background: #EBB700; color: #00338D; font-weight: 700">Fiets laten ophalen</span>
+<span style="justify-self: start; padding: 14px 24px; border-radius: 999px; background: #F7CF45; color: #002266; font-weight: 700; transform: translateY(-1px); box-shadow: 0 6px 16px rgba(0,51,141,.22)">Fiets laten ophalen</span>
+<span style="justify-self: start; padding: 12px 22px; border-radius: 999px; border: 2px solid #00338D; color: #00338D; font-weight: 700">Word sponsor</span>
+<span style="justify-self: start; padding: 12px 22px; border-radius: 999px; border: 2px solid #00338D; background: #00338D; color: #FFFFFF; font-weight: 700; transform: translateY(-1px); box-shadow: 0 6px 16px rgba(0,51,141,.22)">Word sponsor</span>
+</div>
+</div>
+
+<div style="background: #00338D; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 16px; color: #FFFFFF">
+<h2 style="margin: 0; font-size: 22px">Knoppen op blauw</h2>
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px 24px; align-items: center">
+<span style="font-size: 13px; font-weight: 700; color: #D6E0F5">Rust</span><span style="font-size: 13px; font-weight: 700; color: #D6E0F5">Hover: lijnknop vult zich wit</span>
+<span style="justify-self: start; padding: 12px 22px; border-radius: 999px; border: 2px solid #FFFFFF; color: #FFFFFF; font-weight: 700">Hoe werkt het?</span>
+<span style="justify-self: start; padding: 12px 22px; border-radius: 999px; border: 2px solid #FFFFFF; background: #FFFFFF; color: #00338D; font-weight: 700; transform: translateY(-1px); box-shadow: 0 6px 16px rgba(0,10,40,.3)">Hoe werkt het?</span>
+<span style="justify-self: start; padding: 14px 24px; border-radius: 999px; background: #EBB700; color: #00338D; font-weight: 700">Doneer een kacheltje</span>
+<span style="justify-self: start; padding: 14px 24px; border-radius: 999px; background: #F7CF45; color: #002266; font-weight: 700; transform: translateY(-1px); box-shadow: 0 6px 16px rgba(0,10,40,.3)">Doneer een kacheltje</span>
+<span style="justify-self: start; width: 44px; height: 44px; border-radius: 50%; border: 1px solid #4D73C4; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle></svg></span>
+<span style="justify-self: start; width: 44px; height: 44px; border-radius: 50%; background: #EBB700; border: 1px solid #EBB700; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle></svg></span>
+</div>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #D6DDEA; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: 22px">Hoofdmenu en tabbladen</h2>
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px 24px; align-items: center">
+<span style="font-size: 13px; font-weight: 700; color: #55565A">Rust</span><span style="font-size: 13px; font-weight: 700; color: #55565A">Hover: lichtblauw vlakje, tekst Lions-blauw</span>
+<span style="justify-self: start; padding: 12px 14px; font-weight: 600">Agenda</span>
+<span style="justify-self: start; padding: 12px 14px; font-weight: 600; background: #E8EDF5; color: #00338D; border-radius: 10px">Agenda</span>
+<span style="justify-self: start; padding: 12px 14px; font-weight: 700; color: #00338D; border-bottom: 3px solid #EBB700">Wat we doen <span style="font-weight: 400; font-size: 13px; color: #55565A">(actief)</span></span>
+<span style="justify-self: start; padding: 12px 14px; font-weight: 700; color: #00338D; border-bottom: 3px solid #EBB700; background: #E8EDF5; border-radius: 10px 10px 0 0">Wat we doen</span>
+<span style="justify-self: start; padding: 16px 16px; font-weight: 600; border-bottom: 3px solid transparent">Foto's <span style="font-weight: 400; font-size: 13px; color: #55565A">(tabblad)</span></span>
+<span style="justify-self: start; padding: 16px 16px; font-weight: 600; color: #00338D; background: #EEF2F9">Foto's</span>
+</div>
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #D6DDEA; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-size: 22px">Filterknoppen bij Wat we doen</h2>
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px 24px; align-items: center">
+<span style="font-size: 13px; font-weight: 700; color: #55565A">Rust</span><span style="font-size: 13px; font-weight: 700; color: #55565A">Hover: blauwe rand en tekst</span>
+<span style="justify-self: start; padding: 10px 18px; border-radius: 999px; border: 1px solid #C9D0DF; font-weight: 600">Evenementen</span>
+<span style="justify-self: start; padding: 10px 18px; border-radius: 999px; border: 1px solid #00338D; background: #E8EDF5; color: #00338D; font-weight: 600">Evenementen</span>
+<span style="justify-self: start; padding: 10px 18px; border-radius: 999px; border: 1px solid #00338D; background: #00338D; color: #FFFFFF; font-weight: 600">Alles <span style="font-weight: 400; font-size: 13px">(gekozen)</span></span>
+<span style="font-size: 14px; color: #55565A">Gekozen filter verandert niet bij hover</span>
+</div>
+</div>
+
+</div>
+
+<div style="background: #FFFFFF; border: 1px solid #D6DDEA; border-radius: 20px; padding: 26px; display: flex; gap: 28px; align-items: flex-start">
+<div style="flex: 0 0 300px; display: flex; flex-direction: column; gap: 8px">
+<h2 style="margin: 0; font-size: 22px">Mobiel menu</h2>
+<p style="margin: 0; color: #55565A; font-size: 16px">Bij hover of tik wordt de tegel lichter blauw, krijgt hij een gele rand en schuift hij iets naar rechts. De huidige pagina kleurt lichtgeel.</p>
+</div>
+<div style="flex: 1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; background: #00338D; border-radius: 16px; padding: 20px">
+<span style="font-size: 13px; font-weight: 700; color: #D6E0F5">Rust</span><span style="font-size: 13px; font-weight: 700; color: #D6E0F5">Hover</span>
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 14px 16px; background: #1A4AA3; border: 2px solid #2F5DB5; border-radius: 16px; color: #FFFFFF"><span style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 22px">Agenda</span><span style="width: 32px; height: 32px; border-radius: 50%; background: #EBB700"></span></div>
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 14px 16px; background: #2B5FB8; border: 2px solid #EBB700; border-radius: 16px; color: #FFFFFF; transform: translateX(4px)"><span style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 22px">Agenda</span><span style="width: 32px; height: 32px; border-radius: 50%; background: #EBB700"></span></div>
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 14px 16px; background: #FFFFFF; border: 2px solid #EBB700; border-radius: 16px; color: #00338D"><span style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 22px">Wat we doen</span><span style="width: 32px; height: 32px; border-radius: 50%; background: #EBB700"></span></div>
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 14px 16px; background: #FFF6D6; border: 2px solid #EBB700; border-radius: 16px; color: #00338D; transform: translateX(4px)"><span style="font-family: 'Helvetica Neue Condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif; font-weight: 700; font-size: 22px">Wat we doen</span><span style="width: 32px; height: 32px; border-radius: 50%; background: #EBB700"></span></div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1180}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
