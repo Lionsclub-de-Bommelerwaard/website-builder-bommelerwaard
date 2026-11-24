@@ -17,6 +17,7 @@ Er is ook een uitgebreidere technische beschrijving, bedoeld voor Claude Code: [
 | `build.py` | Claude Code | ja | Het buildscript: zet `design/` + `assets/` om naar `site/`. |
 | `build/pages.json` | Claude Code | ja | Per pagina de URL, de titel en eventueel een omschrijving of OG-afbeelding. |
 | `static/` | Claude Code | ja | JavaScript (`dc-runtime.js`, formulieren) en plek voor eigen CSS, favicon en dergelijke. Wordt 1-op-1 naar `site/` gekopieerd. |
+| `static/data/nieuws.json` | Webmaster | ja | Nieuwsberichten met inclusieve `visibleFrom`- en `visibleUntil`-datums/tijden (`YYYY-MM-DD` of `YYYY-MM-DDTHH:mm`). |
 | `update-export.sh` | Claude Code | ja | Verwerkt een nieuwe export van Job in één keer. |
 | `.github/workflows/build.yml` | Claude Code | ja | GitHub Actions: bouwt en publiceert de site bij elke push. |
 | `site/` | gegenereerd | **nee** | De uiteindelijke website. Wordt bij elke build gewist en opnieuw gemaakt. |
@@ -31,6 +32,7 @@ python3 build.py
 - Je hebt alleen Python 3 nodig (standaardbibliotheek) en een JavaScript-engine. Het script gebruikt **Node.js** als dat geïnstalleerd is, en anders de JavaScriptCore-engine die op macOS standaard aanwezig is.
 - `static/js/dc-runtime.js` leest het templateformaat van Claude Design (`{{ }}`, `<sc-if>`, `<sc-for>`, `class Component extends DCLogic` met `setState`). De build gebruikt die runtime om elke pagina vooraf naar HTML te renderen, zodat zoekmachines en bezoekers zonder JavaScript alles zien. In de browser gebruikt dezelfde runtime de pagina's om menu, filters, tabs, carrousels, de lightbox en formulieren te laten werken, precies zoals in het ontwerp.
 - De build doet ook automatisch: links omzetten naar nette URL's (`/agenda/` enzovoort), gedeelde CSS in `/css/site.css` zetten, `.ics`-agendabestanden maken, de social-links invullen, `name`-attributen aan formuliervelden geven, lazy-loading, meta- en OG-tags, `sitemap.xml` en `robots.txt`.
+- De nieuwsberichten staan in `static/data/nieuws.json`. Pas daar de tekst, afbeelding, link en zichtbaarheid aan; `visibleFrom` en `visibleUntil` zijn inclusieve lokale datums/tijden in `YYYY-MM-DD`-formaat, eventueel met `THH:mm`. Zonder tijd geldt `00:00`. De build neemt alleen nu zichtbare berichten in de vooraf gerenderde HTML op en de browser leest hetzelfde JSON-bestand opnieuw in.
 - Staat er in een nieuwe export een **nieuwe pagina**, dan meldt de build dat met een waarschuwing. Voeg die pagina dan toe aan `build/pages.json` met een URL en titel.
 
 Lokaal bekijken:

@@ -20,6 +20,7 @@ import subprocess
 import sys
 import tempfile
 import html as htmlmod
+from datetime import datetime
 from pathlib import Path
 from urllib.parse import unquote
 
@@ -31,6 +32,7 @@ STATIC = ROOT / "static"
 CONFIG = ROOT / "build" / "pages.json"
 SITE = ROOT / "site"
 RUNTIME = STATIC / "js" / "dc-runtime.js"
+NEWS_DATA = STATIC / "data" / "nieuws.json"
 JSC = "/System/Library/Frameworks/JavaScriptCore.framework/Versions/A/Helpers/jsc"
 
 warnings = []
@@ -82,6 +84,73 @@ def read_dc(path):
                     props[k] = v["default"]
         code = sm.group(2)
     return {"helmet": helmet, "body": body.strip(), "code": code, "props": props}
+
+
+def parse_news_datetime(value):
+    if not isinstance(value, str) or not re.fullmatch(
+            r"\d{4}-\d{2}-\d{2}(?:T(?:[01]\d|2[0-3]):[0-5]\d)?", value):
+        raise ValueError("verwacht YYYY-MM-DD of YYYY-MM-DDTHH:mm")
+    return datetime.fromisoformat(value)
+
+
+def active_news_items(used_assets, now=None):
+    """Lees de publicatievensters uit nieuws.json en geef de zichtbare berichten terug."""
+    data = json.loads(NEWS_DATA.read_text(encoding="utf-8"))
+    if not isinstance(data, dict) or not isinstance(data.get("items"), list):
+        raise ValueError(f"{NEWS_DATA}: verwacht een object met een items-array")
+
+    now = now or datetime.now()
+    required = ("cat", "title", "text", "date", "img", "alt", "pos", "cta", "href")
+    active = []
+    for index, item in enumerate(data["items"], start=1):
+        if not isinstance(item, dict):
+            raise ValueError(f"{NEWS_DATA}: item {index} moet een object zijn")
+        missing = [key for key in required if not isinstance(item.get(key), str)]
+        if missing:
+            raise ValueError(f"{NEWS_DATA}: item {index} mist tekstvelden: {', '.join(missing)}")
+        if not re.fullmatch(r"/assets/[A-Za-z0-9._-]+", item["img"]):
+            raise ValueError(f"{NEWS_DATA}: item {index} moet een lokale afbeelding onder /assets/ gebruiken")
+        asset = item["img"].lstrip("/")
+        if not (ROOT / asset).is_file():
+            raise ValueError(f"{NEWS_DATA}: afbeelding van item {index} bestaat niet: {item['img']}")
+        used_assets.add(asset)
+        try:
+            start = parse_news_datetime(item["visibleFrom"])
+            end = parse_news_datetime(item["visibleUntil"])
+        except (KeyError, TypeError, ValueError) as error:
+            raise ValueError(
+                f"{NEWS_DATA}: item {index} heeft ongeldige visibleFrom/visibleUntil-datums of -tijden"
+            ) from error
+        if start > end:
+            raise ValueError(f"{NEWS_DATA}: item {index} heeft visibleFrom na visibleUntil")
+        if start <= now <= end:
+            active.append(item)
+    return active
+
+
+def inject_news_items(code, items):
+    """Vervang de ontwerp-export-array zodat de statische HTML ook nieuws.json gebruikt."""
+    replacement = "var ITEMS = " + json.dumps(items, ensure_ascii=False) + ";"
+    code, count = re.subn(r"var ITEMS = \[.*?\];", lambda _: replacement, code, count=1, flags=re.S)
+    if count != 1:
+        raise ValueError("Nieuws.dc.html bevat niet precies de verwachte var ITEMS-array")
+    return code
+
+
+def guard_featured_news(body):
+    """Verberg de uitgelichte kaart als er geen enkel nieuwsbericht actief is."""
+    pattern = r"(<!-- UITGELICHT -->\s*)(<section\b.*?</section>)(\s*<!-- OVERZICHT -->)"
+    body, count = re.subn(
+        pattern,
+        lambda match: match.group(1) + '<sc-if value="{{ top }}">' + match.group(2)
+        + "</sc-if>" + match.group(3),
+        body,
+        count=1,
+        flags=re.S,
+    )
+    if count != 1:
+        raise ValueError("Nieuws.dc.html bevat niet de verwachte sectie UITGELICHT")
+    return body
 
 
 # --------------------------------------------------------------------------- herschrijven
@@ -242,6 +311,7 @@ def page_html(cfg, page, rendered, tpl, code, props, head_links, local_css):
     canonical = site_url + page["path"]
     esc = lambda s: htmlmod.escape(s, quote=True)
     safe_code = code.replace("</script", "<\\/script")
+    page_script = '<script src="/js/nieuws.js"></script>\n' if page["design"] == "Nieuws.dc.html" else ""
     if "</script" in tpl.lower():
         raise RuntimeError(f'{page["design"]}: template bevat </script>')
     head_extra = "\n".join(head_links)
@@ -276,6 +346,7 @@ def page_html(cfg, page, rendered, tpl, code, props, head_links, local_css):
 {safe_code}
 DC.mount(document.getElementById('dc-root'), document.getElementById('dc-tpl').textContent, Component, {json.dumps(props)});
 </script>
+{page_script}
 </body>
 </html>
 """
@@ -298,6 +369,12 @@ def main():
     pages = []
     for p in cfg["pages"]:
         dc = read_dc(DESIGN / p["design"])
+        if p["design"] == "Nieuws.dc.html":
+            try:
+                dc["code"] = inject_news_items(dc["code"], active_news_items(used_assets))
+                dc["body"] = guard_featured_news(dc["body"])
+            except (OSError, ValueError, json.JSONDecodeError) as e:
+                sys.exit(f"Nieuwsdata verwerken mislukt:\n{e}")
         dc["body"] = rewrite(dc["body"])
         dc["code"] = rewrite(dc["code"])
         pages.append((p, dc))

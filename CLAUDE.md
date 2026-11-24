@@ -20,6 +20,13 @@ design/
   asset-map.json      vertaling van /_blob/<id> naar assets/<bestand>
 assets/               alle foto's, logo's, de video en de pdf's (235 bestanden)
 ```
+## Architectuur
+
+Javascript zo veel mogelijk in .js files in de /js map
+Maak hergebruik mogelijk
+Styling via aparte .css files in de /css map
+Gebruik dezelfde css class namen zodat aanpassingen direct over de hele site doorgevoerd worden
+Zet nieuwsberichten in `static/data/nieuws.json`. `visibleFrom` en `visibleUntil` zijn inclusieve lokale datums/tijden in `YYYY-MM-DD`-formaat, eventueel met `THH:mm`; zonder tijd geldt `00:00`. JavaScript toont een bericht alleen binnen dat venster.
 
 ## Het ontwerpformaat (.dc.html)
 
