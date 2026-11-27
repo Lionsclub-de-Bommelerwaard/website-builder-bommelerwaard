@@ -208,6 +208,19 @@ def fix_social(body, socials):
     return body
 
 
+def yellow_header_cta(body, page):
+    """Maak de blauwe 'Doe mee'-knop in de header geel (Lions-geel, zoals in het mobiele menu)."""
+    def repl(m):
+        tag = m.group(1).replace("lb-btn--blue", "lb-btn--yellow")
+        tag = re.sub(r"background:\s*#00338D", "background: #EBB700", tag, flags=re.I)
+        tag = re.sub(r"(?<![-\w])color:\s*#FFFFFF", "color: #00338D", tag, flags=re.I)
+        return tag + m.group(2)
+    body, count = re.subn(r'(<a\b[^>]*\bclass="[^"]*\blb-btn--blue\b[^"]*"[^>]*>)(\s*Doe mee\s*</a>)', repl, body)
+    if count == 0 and re.search(r">\s*Doe mee\s*</a>", body):
+        warn(f"{page}: geen blauwe 'Doe mee'-knop in de header gevonden om geel te maken")
+    return body
+
+
 def add_field_names(body, page):
     """Geef formuliervelden een name-attribuut (afgeleid van het label), zodat ze verstuurd worden."""
     seen = {}
@@ -403,6 +416,7 @@ def main():
     for p, dc in pages:
         body = extract_ics(dc["body"], p["path"], extra_files)
         body = fix_social(body, socials)
+        body = yellow_header_cta(body, p["design"])
         body = add_field_names(body, p["design"])
         body = lazy_images(body)
         js = (runtime + "\n" + dc["code"] + "\n"
