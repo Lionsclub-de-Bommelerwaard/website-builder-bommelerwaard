@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "cat": "actie",
+      "title": "Norman en Heimen bouwen aan de nieuwe website",
+      "text": "Achter de schermen werken Norman en Heimen aan een nieuwe website voor Lionsclub De Bommelerwaard: overzichtelijker, beter leesbaar en met al onze activiteiten op één plek.",
+      "date": "November 2026",
+      "img": "/assets/nieuws-nieuwe-website.jpg",
+      "alt": "Heimen werkt staand aan een bureau op een laptop, met op een groot scherm de nieuwe website van de Lionsclub",
+      "pos": "50% 12%",
+      "cta": "Neem contact op",
+      "href": "/contact/",
+      "visibleFrom": "2026-11-27",
+      "visibleUntil": "2099-12-31"
+    },
+    {
       "cat": "evenement",
       "title": "Inschrijving Koekeloeretoere 2027 is geopend",
       "text": "Op zondag 18 april 2027 rijden we weer. Deelname kost € 85 per persoon; de opbrengst gaat naar de vaartocht voor ouderen op de Columbus.",

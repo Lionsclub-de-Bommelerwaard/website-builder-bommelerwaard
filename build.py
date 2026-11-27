@@ -111,9 +111,11 @@ def active_news_items(used_assets, now=None):
         if not re.fullmatch(r"/assets/[A-Za-z0-9._-]+", item["img"]):
             raise ValueError(f"{NEWS_DATA}: item {index} moet een lokale afbeelding onder /assets/ gebruiken")
         asset = item["img"].lstrip("/")
-        if not (ROOT / asset).is_file():
+        if (ROOT / asset).is_file():
+            used_assets.add(asset)
+        elif not (STATIC / asset).is_file():
+            # static/assets/ overleeft een nieuwe export en wordt 1-op-1 naar site/ gekopieerd
             raise ValueError(f"{NEWS_DATA}: afbeelding van item {index} bestaat niet: {item['img']}")
-        used_assets.add(asset)
         try:
             start = parse_news_datetime(item["visibleFrom"])
             end = parse_news_datetime(item["visibleUntil"])
