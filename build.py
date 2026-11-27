@@ -139,6 +139,17 @@ def inject_news_items(code, items):
     return code
 
 
+def add_club_category(code):
+    """Voeg het nieuwslabel 'Club' toe (label en filterknop), naast de categorieën uit het ontwerp."""
+    if "club:" in code:
+        return code
+    code, n1 = re.subn(r"(var cats = \{)", r"\1 club: ['Club', '#00338D', '#FFFFFF'],", code, count=1)
+    code, n2 = re.subn(r"(var defs = \[\['alle', 'Alles'\],)", r"\1 ['club', 'Club'],", code, count=1)
+    if n1 != 1 or n2 != 1:
+        raise ValueError("Nieuws.dc.html bevat niet de verwachte cats/defs om het label Club toe te voegen")
+    return code
+
+
 def guard_featured_news(body):
     """Verberg de uitgelichte kaart als er geen enkel nieuwsbericht actief is."""
     pattern = r"(<!-- UITGELICHT -->\s*)(<section\b.*?</section>)(\s*<!-- OVERZICHT -->)"
@@ -388,6 +399,7 @@ def main():
             try:
                 dc["code"] = inject_news_items(dc["code"], active_news_items(used_assets))
                 dc["body"] = guard_featured_news(dc["body"])
+                dc["code"] = add_club_category(dc["code"])
             except (OSError, ValueError, json.JSONDecodeError) as e:
                 sys.exit(f"Nieuwsdata verwerken mislukt:\n{e}")
         dc["body"] = rewrite(dc["body"])
