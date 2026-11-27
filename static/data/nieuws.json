@@ -2,6 +2,19 @@
   "items": [
     {
       "cat": "actie",
+      "title": "Ingezameld vreemd en oud geld overgedragen aan Fight for Sight",
+      "text": "De munten en biljetten die bij ons zijn ingeleverd, zijn overgedragen aan Lions Fight for Sight. De volledige opbrengst gaat naar oogzorg, zoals staaroperaties in ontwikkelingslanden. Dank aan iedereen die zijn oude geld inleverde!",
+      "date": "November 2026",
+      "img": "/assets/nieuws-fight-for-sight.jpg",
+      "alt": "Twee Lionsleden dragen bij een auto een gele tas met ingezameld geld over, naast een vlag van Lions Fight for Sight",
+      "pos": "50% 40%",
+      "cta": "Zo werkt vreemd en oud geld",
+      "href": "/vreemd-en-oud-geld/",
+      "visibleFrom": "2026-11-27",
+      "visibleUntil": "2099-12-31"
+    },
+    {
+      "cat": "actie",
       "title": "Norman en Heimen bouwen aan de nieuwe website",
       "text": "Achter de schermen werken Norman en Heimen aan een nieuwe website voor Lionsclub De Bommelerwaard: overzichtelijker, beter leesbaar en met al onze activiteiten op één plek.",
       "date": "November 2026",
